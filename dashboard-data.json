@@ -1,8 +1,8 @@
 {
   "teamName": "Sunday Club",
   "teamId": "10442708",
-  "lastSync": "2026-12-11T10:10:32.294Z",
-  "totalPlayers": 86,
+  "lastSync": "2026-12-13T06:05:58.194Z",
+  "totalPlayers": 85,
   "players": [
     {
       "id": "52294797",
@@ -43,7 +43,7 @@
         "caughtBehind": 0,
         "matches": 6
       },
-      "lastUpdated": "2026-12-11T10:10:31.607Z",
+      "lastUpdated": "2026-12-13T06:05:40.448Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -125,7 +125,7 @@
         "caughtBehind": 0,
         "matches": 10
       },
-      "lastUpdated": "2026-12-11T10:10:29.274Z",
+      "lastUpdated": "2026-12-13T06:05:02.256Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -207,7 +207,7 @@
         "caughtBehind": 2,
         "matches": 47
       },
-      "lastUpdated": "2026-12-11T10:10:29.399Z",
+      "lastUpdated": "2026-12-13T06:04:59.339Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -289,7 +289,7 @@
         "caughtBehind": 0,
         "matches": 3
       },
-      "lastUpdated": "2026-12-11T10:10:29.293Z",
+      "lastUpdated": "2026-12-13T06:05:02.286Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -371,7 +371,7 @@
         "caughtBehind": 0,
         "matches": 6
       },
-      "lastUpdated": "2026-12-11T10:10:29.517Z",
+      "lastUpdated": "2026-12-13T06:05:02.334Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -418,79 +418,79 @@
       "id": "30000671",
       "name": "Arun Balaji",
       "batting": {
-        "runs": 1697,
-        "innings": 241,
-        "average": 10.74,
-        "strikeRate": 101.68,
+        "runs": 1723,
+        "innings": 247,
+        "average": 10.64,
+        "strikeRate": 101.23,
         "highestScore": "42*",
         "thirties": 5,
         "fifties": 0,
         "hundreds": 0,
         "fours": 110,
-        "sixes": 96,
-        "notOuts": 83,
-        "matches": 339
+        "sixes": 98,
+        "notOuts": 85,
+        "matches": 348
       },
       "bowling": {
-        "wickets": 170,
-        "overs": 480,
-        "economy": 9.83,
-        "average": 27.76,
+        "wickets": 174,
+        "overs": 492,
+        "economy": 9.8,
+        "average": 27.7,
         "bestBowling": "4/14",
         "maidens": 3,
-        "runs": 4719,
-        "dotBalls": 1095,
-        "wides": 363,
-        "noBalls": 61,
+        "runs": 4820,
+        "dotBalls": 1130,
+        "wides": 373,
+        "noBalls": 64,
         "threeWickets": 6,
         "fiveWickets": 0,
-        "matches": 339
+        "matches": 348
       },
       "fielding": {
-        "catches": 63,
+        "catches": 65,
         "stumpings": 0,
         "runOuts": 18,
         "caughtBehind": 0,
-        "matches": 339
+        "matches": 348
       },
-      "lastUpdated": "2026-12-11T10:10:29.921Z",
+      "lastUpdated": "2026-12-13T06:05:14.002Z",
       "formats": {
         "box": {
           "batting": {
-            "runs": 1593,
-            "innings": 226,
-            "average": 10.84,
-            "strikeRate": 102.71,
+            "runs": 1619,
+            "innings": 232,
+            "average": 10.72,
+            "strikeRate": 102.21,
             "highestScore": "37",
             "thirties": 4,
             "fifties": 0,
             "hundreds": 0,
             "fours": 103,
-            "sixes": 90,
-            "notOuts": 79,
-            "matches": 309
+            "sixes": 92,
+            "notOuts": 81,
+            "matches": 318
           },
           "bowling": {
-            "wickets": 154,
-            "overs": 448.5,
-            "economy": 9.91,
-            "average": 28.89,
+            "wickets": 158,
+            "overs": 460.5,
+            "economy": 9.87,
+            "average": 28.8,
             "bestBowling": "4/14",
             "maidens": 3,
-            "runs": 4449,
-            "dotBalls": 1018,
-            "wides": 334,
-            "noBalls": 58,
+            "runs": 4550,
+            "dotBalls": 1053,
+            "wides": 344,
+            "noBalls": 61,
             "threeWickets": 5,
             "fiveWickets": 0,
-            "matches": 309
+            "matches": 318
           },
           "fielding": {
-            "catches": 53,
+            "catches": 55,
             "stumpings": 0,
             "runOuts": 18,
             "caughtBehind": 0,
-            "matches": 309
+            "matches": 318
           }
         },
         "tennis": {
@@ -572,7 +572,7 @@
         "caughtBehind": 0,
         "matches": 2
       },
-      "lastUpdated": "2026-12-11T10:10:29.384Z",
+      "lastUpdated": "2026-12-13T06:05:15.064Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -654,7 +654,7 @@
         "caughtBehind": 0,
         "matches": 8
       },
-      "lastUpdated": "2026-12-11T10:10:29.486Z",
+      "lastUpdated": "2026-12-13T06:05:15.164Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -736,7 +736,7 @@
         "caughtBehind": 0,
         "matches": 24
       },
-      "lastUpdated": "2026-12-11T10:10:29.540Z",
+      "lastUpdated": "2026-12-13T06:05:15.261Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -818,7 +818,7 @@
         "caughtBehind": 2,
         "matches": 159
       },
-      "lastUpdated": "2026-12-11T10:10:29.772Z",
+      "lastUpdated": "2026-12-13T06:05:15.908Z",
       "formats": {
         "box": {
           "batting": {
@@ -937,7 +937,7 @@
         "caughtBehind": 0,
         "matches": 1
       },
-      "lastUpdated": "2026-12-11T10:10:29.768Z",
+      "lastUpdated": "2026-12-13T06:05:15.749Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -1019,7 +1019,7 @@
         "caughtBehind": 1,
         "matches": 49
       },
-      "lastUpdated": "2026-12-11T10:10:29.654Z",
+      "lastUpdated": "2026-12-13T06:05:15.960Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -1101,7 +1101,7 @@
         "caughtBehind": 0,
         "matches": 15
       },
-      "lastUpdated": "2026-12-11T10:10:29.757Z",
+      "lastUpdated": "2026-12-13T06:05:16.411Z",
       "formats": {
         "box": {
           "batting": {
@@ -1220,7 +1220,7 @@
         "caughtBehind": 3,
         "matches": 77
       },
-      "lastUpdated": "2026-12-11T10:10:29.919Z",
+      "lastUpdated": "2026-12-13T06:05:16.478Z",
       "formats": {
         "box": {
           "batting": {
@@ -1339,7 +1339,7 @@
         "caughtBehind": 6,
         "matches": 199
       },
-      "lastUpdated": "2026-12-11T10:10:29.864Z",
+      "lastUpdated": "2026-12-13T06:05:16.934Z",
       "formats": {
         "box": {
           "batting": {
@@ -1458,7 +1458,7 @@
         "caughtBehind": 0,
         "matches": 53
       },
-      "lastUpdated": "2026-12-11T10:10:31.632Z",
+      "lastUpdated": "2026-12-13T06:05:38.371Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -1540,7 +1540,7 @@
         "caughtBehind": 0,
         "matches": 14
       },
-      "lastUpdated": "2026-12-11T10:10:29.854Z",
+      "lastUpdated": "2026-12-13T06:05:16.694Z",
       "formats": {
         "box": {
           "batting": {
@@ -1622,7 +1622,7 @@
         "caughtBehind": 0,
         "matches": 76
       },
-      "lastUpdated": "2026-12-11T10:10:30.045Z",
+      "lastUpdated": "2026-12-13T06:05:17.350Z",
       "formats": {
         "box": {
           "batting": {
@@ -1741,7 +1741,7 @@
         "caughtBehind": 0,
         "matches": 48
       },
-      "lastUpdated": "2026-12-11T10:10:29.944Z",
+      "lastUpdated": "2026-12-13T06:05:18.862Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -1823,7 +1823,7 @@
         "caughtBehind": 0,
         "matches": 4
       },
-      "lastUpdated": "2026-12-11T10:10:31.692Z",
+      "lastUpdated": "2026-12-13T06:05:40.473Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -1870,79 +1870,79 @@
       "id": "52858716",
       "name": "Gnanam",
       "batting": {
-        "runs": 105,
-        "innings": 31,
-        "average": 8.08,
-        "strikeRate": 60.34,
-        "highestScore": "20*",
+        "runs": 144,
+        "innings": 34,
+        "average": 10.29,
+        "strikeRate": 69.23,
+        "highestScore": "24",
         "thirties": 0,
         "fifties": 0,
         "hundreds": 0,
-        "fours": 7,
-        "sixes": 4,
-        "notOuts": 18,
-        "matches": 73
+        "fours": 12,
+        "sixes": 5,
+        "notOuts": 20,
+        "matches": 82
       },
       "bowling": {
-        "wickets": 13,
-        "overs": 35,
-        "economy": 11.54,
-        "average": 31.08,
+        "wickets": 15,
+        "overs": 41.1,
+        "economy": 11.32,
+        "average": 31.07,
         "bestBowling": "2/15",
         "maidens": 0,
-        "runs": 404,
-        "dotBalls": 84,
-        "wides": 42,
-        "noBalls": 5,
+        "runs": 466,
+        "dotBalls": 94,
+        "wides": 44,
+        "noBalls": 6,
         "threeWickets": 0,
         "fiveWickets": 0,
-        "matches": 73
+        "matches": 82
       },
       "fielding": {
-        "catches": 13,
+        "catches": 14,
         "stumpings": 0,
         "runOuts": 4,
         "caughtBehind": 0,
-        "matches": 73
+        "matches": 82
       },
-      "lastUpdated": "2026-12-11T10:10:30.023Z",
+      "lastUpdated": "2026-12-13T06:05:20.198Z",
       "formats": {
         "box": {
           "batting": {
-            "runs": 79,
-            "innings": 23,
-            "average": 8.78,
-            "strikeRate": 65.83,
-            "highestScore": "20*",
+            "runs": 118,
+            "innings": 26,
+            "average": 11.8,
+            "strikeRate": 76.62,
+            "highestScore": "24",
             "thirties": 0,
             "fifties": 0,
             "hundreds": 0,
-            "fours": 5,
-            "sixes": 4,
-            "notOuts": 14,
-            "matches": 57
+            "fours": 10,
+            "sixes": 5,
+            "notOuts": 16,
+            "matches": 66
           },
           "bowling": {
-            "wickets": 11,
-            "overs": 28,
-            "economy": 11.64,
-            "average": 29.64,
+            "wickets": 13,
+            "overs": 34.1,
+            "economy": 11.36,
+            "average": 29.85,
             "bestBowling": "2/15",
             "maidens": 0,
-            "runs": 326,
-            "dotBalls": 66,
-            "wides": 33,
-            "noBalls": 5,
+            "runs": 388,
+            "dotBalls": 76,
+            "wides": 35,
+            "noBalls": 6,
             "threeWickets": 0,
             "fiveWickets": 0,
-            "matches": 57
+            "matches": 66
           },
           "fielding": {
-            "catches": 10,
+            "catches": 11,
             "stumpings": 0,
             "runOuts": 2,
             "caughtBehind": 0,
-            "matches": 57
+            "matches": 66
           }
         },
         "tennis": {
@@ -2024,7 +2024,7 @@
         "caughtBehind": 0,
         "matches": 73
       },
-      "lastUpdated": "2026-12-11T10:10:30.031Z",
+      "lastUpdated": "2026-12-13T06:05:20.410Z",
       "formats": {
         "box": {
           "batting": {
@@ -2143,7 +2143,7 @@
         "caughtBehind": 0,
         "matches": 4
       },
-      "lastUpdated": "2026-12-11T10:10:31.772Z",
+      "lastUpdated": "2026-12-13T06:05:41.657Z",
       "formats": {
         "box": {
           "batting": {
@@ -2225,7 +2225,7 @@
         "caughtBehind": 1,
         "matches": 45
       },
-      "lastUpdated": "2026-12-11T10:10:30.027Z",
+      "lastUpdated": "2026-12-13T06:05:19.317Z",
       "formats": {
         "box": {
           "batting": {
@@ -2344,7 +2344,7 @@
         "caughtBehind": 1,
         "matches": 30
       },
-      "lastUpdated": "2026-12-11T10:10:30.148Z",
+      "lastUpdated": "2026-12-13T06:05:25.383Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -2426,7 +2426,7 @@
         "caughtBehind": 0,
         "matches": 4
       },
-      "lastUpdated": "2026-12-11T10:10:31.685Z",
+      "lastUpdated": "2026-12-13T06:05:41.751Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -2508,7 +2508,7 @@
         "caughtBehind": 1,
         "matches": 2
       },
-      "lastUpdated": "2026-12-11T10:10:31.715Z",
+      "lastUpdated": "2026-12-13T06:05:41.685Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -2590,7 +2590,7 @@
         "caughtBehind": 0,
         "matches": 25
       },
-      "lastUpdated": "2026-12-11T10:10:30.239Z",
+      "lastUpdated": "2026-12-13T06:05:24.332Z",
       "formats": {
         "box": {
           "batting": {
@@ -2709,7 +2709,7 @@
         "caughtBehind": 0,
         "matches": 2
       },
-      "lastUpdated": "2026-12-11T10:10:31.754Z",
+      "lastUpdated": "2026-12-13T06:05:41.823Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -2791,7 +2791,7 @@
         "caughtBehind": 0,
         "matches": 56
       },
-      "lastUpdated": "2026-12-11T10:10:30.161Z",
+      "lastUpdated": "2026-12-13T06:05:24.256Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -2873,7 +2873,7 @@
         "caughtBehind": 0,
         "matches": 4
       },
-      "lastUpdated": "2026-12-11T10:10:30.131Z",
+      "lastUpdated": "2026-12-13T06:05:24.023Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -2955,7 +2955,7 @@
         "caughtBehind": 0,
         "matches": 8
       },
-      "lastUpdated": "2026-12-11T10:10:30.230Z",
+      "lastUpdated": "2026-12-13T06:05:25.781Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -3002,79 +3002,79 @@
       "id": "31974223",
       "name": "Manoj Jeganath",
       "batting": {
-        "runs": 5777,
-        "innings": 332,
-        "average": 25.68,
-        "strikeRate": 167.84,
+        "runs": 5848,
+        "innings": 340,
+        "average": 25.21,
+        "strikeRate": 167.37,
         "highestScore": "73",
-        "thirties": 51,
+        "thirties": 52,
         "fifties": 16,
         "hundreds": 0,
-        "fours": 292,
-        "sixes": 514,
-        "notOuts": 107,
-        "matches": 352
+        "fours": 297,
+        "sixes": 518,
+        "notOuts": 108,
+        "matches": 361
       },
       "bowling": {
-        "wickets": 127,
-        "overs": 315.1,
-        "economy": 10.06,
-        "average": 24.97,
+        "wickets": 129,
+        "overs": 325.4,
+        "economy": 10.05,
+        "average": 25.38,
         "bestBowling": "3/8",
         "maidens": 2,
-        "runs": 3171,
-        "dotBalls": 776,
-        "wides": 223,
+        "runs": 3274,
+        "dotBalls": 800,
+        "wides": 236,
         "noBalls": 43,
         "threeWickets": 9,
         "fiveWickets": 0,
-        "matches": 352
+        "matches": 361
       },
       "fielding": {
-        "catches": 89,
+        "catches": 92,
         "stumpings": 7,
         "runOuts": 25,
         "caughtBehind": 31,
-        "matches": 352
+        "matches": 361
       },
-      "lastUpdated": "2026-12-11T10:10:30.290Z",
+      "lastUpdated": "2026-12-13T06:05:25.548Z",
       "formats": {
         "box": {
           "batting": {
-            "runs": 5097,
-            "innings": 295,
-            "average": 25.61,
-            "strikeRate": 171.5,
+            "runs": 5168,
+            "innings": 303,
+            "average": 25.09,
+            "strikeRate": 170.9,
             "highestScore": "73",
-            "thirties": 40,
+            "thirties": 41,
             "fifties": 16,
             "hundreds": 0,
-            "fours": 242,
-            "sixes": 478,
-            "notOuts": 96,
-            "matches": 313
+            "fours": 247,
+            "sixes": 482,
+            "notOuts": 97,
+            "matches": 322
           },
           "bowling": {
-            "wickets": 121,
-            "overs": 289.1,
-            "economy": 10.04,
-            "average": 24,
+            "wickets": 123,
+            "overs": 299.4,
+            "economy": 10.03,
+            "average": 24.45,
             "bestBowling": "3/8",
             "maidens": 2,
-            "runs": 2904,
-            "dotBalls": 711,
-            "wides": 206,
+            "runs": 3007,
+            "dotBalls": 735,
+            "wides": 219,
             "noBalls": 40,
             "threeWickets": 9,
             "fiveWickets": 0,
-            "matches": 313
+            "matches": 322
           },
           "fielding": {
-            "catches": 78,
+            "catches": 81,
             "stumpings": 7,
             "runOuts": 22,
             "caughtBehind": 19,
-            "matches": 313
+            "matches": 322
           }
         },
         "tennis": {
@@ -3156,7 +3156,7 @@
         "caughtBehind": 0,
         "matches": 7
       },
-      "lastUpdated": "2026-12-11T10:10:31.796Z",
+      "lastUpdated": "2026-12-13T06:05:53.706Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -3203,79 +3203,79 @@
       "id": "3224827",
       "name": "Meghanathan TKM",
       "batting": {
-        "runs": 1796,
-        "innings": 218,
-        "average": 11.82,
-        "strikeRate": 103.1,
+        "runs": 1818,
+        "innings": 225,
+        "average": 11.43,
+        "strikeRate": 102.65,
         "highestScore": "44*",
         "thirties": 4,
         "fifties": 0,
         "hundreds": 0,
-        "fours": 95,
-        "sixes": 125,
+        "fours": 96,
+        "sixes": 126,
         "notOuts": 66,
-        "matches": 267
+        "matches": 276
       },
       "bowling": {
         "wickets": 54,
-        "overs": 161,
-        "economy": 10.69,
-        "average": 31.87,
+        "overs": 162,
+        "economy": 10.65,
+        "average": 31.96,
         "bestBowling": "3/10",
         "maidens": 2,
-        "runs": 1721,
-        "dotBalls": 373,
+        "runs": 1726,
+        "dotBalls": 378,
         "wides": 132,
-        "noBalls": 27,
+        "noBalls": 28,
         "threeWickets": 3,
         "fiveWickets": 0,
-        "matches": 267
+        "matches": 276
       },
       "fielding": {
-        "catches": 33,
+        "catches": 34,
         "stumpings": 6,
-        "runOuts": 17,
+        "runOuts": 19,
         "caughtBehind": 14,
-        "matches": 267
+        "matches": 276
       },
-      "lastUpdated": "2026-12-11T10:10:30.327Z",
+      "lastUpdated": "2026-12-13T06:05:25.469Z",
       "formats": {
         "box": {
           "batting": {
-            "runs": 1483,
-            "innings": 184,
-            "average": 11.68,
-            "strikeRate": 103.34,
+            "runs": 1505,
+            "innings": 191,
+            "average": 11.23,
+            "strikeRate": 102.8,
             "highestScore": "35",
             "thirties": 3,
             "fifties": 0,
             "hundreds": 0,
-            "fours": 72,
-            "sixes": 111,
+            "fours": 73,
+            "sixes": 112,
             "notOuts": 57,
-            "matches": 228
+            "matches": 237
           },
           "bowling": {
             "wickets": 50,
-            "overs": 151.4,
-            "economy": 10.63,
-            "average": 32.24,
+            "overs": 152.4,
+            "economy": 10.59,
+            "average": 32.34,
             "bestBowling": "3/10",
             "maidens": 2,
-            "runs": 1612,
-            "dotBalls": 351,
+            "runs": 1617,
+            "dotBalls": 356,
             "wides": 125,
-            "noBalls": 27,
+            "noBalls": 28,
             "threeWickets": 3,
             "fiveWickets": 0,
-            "matches": 228
+            "matches": 237
           },
           "fielding": {
-            "catches": 28,
+            "catches": 29,
             "stumpings": 6,
-            "runOuts": 16,
+            "runOuts": 18,
             "caughtBehind": 6,
-            "matches": 228
+            "matches": 237
           }
         },
         "tennis": {
@@ -3357,7 +3357,7 @@
         "caughtBehind": 0,
         "matches": 0
       },
-      "lastUpdated": "2026-12-11T10:10:30.445Z"
+      "lastUpdated": "2026-12-13T06:05:26.083Z"
     },
     {
       "id": "43184469",
@@ -3398,7 +3398,7 @@
         "caughtBehind": 1,
         "matches": 7
       },
-      "lastUpdated": "2026-12-11T10:10:31.823Z",
+      "lastUpdated": "2026-12-13T06:05:44.921Z",
       "formats": {
         "box": {
           "batting": {
@@ -3480,7 +3480,7 @@
         "caughtBehind": 2,
         "matches": 6
       },
-      "lastUpdated": "2026-12-11T10:10:30.329Z",
+      "lastUpdated": "2026-12-13T06:05:25.920Z",
       "formats": {
         "box": {
           "batting": {
@@ -3599,7 +3599,7 @@
         "caughtBehind": 0,
         "matches": 1
       },
-      "lastUpdated": "2026-12-11T10:10:30.470Z",
+      "lastUpdated": "2026-12-13T06:05:25.796Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -3646,79 +3646,79 @@
       "id": "41473990",
       "name": "Muthuraj anna",
       "batting": {
-        "runs": 2214,
-        "innings": 258,
-        "average": 12.37,
-        "strikeRate": 120.46,
+        "runs": 2273,
+        "innings": 266,
+        "average": 12.49,
+        "strikeRate": 119.69,
         "highestScore": "51*",
         "thirties": 12,
         "fifties": 1,
         "hundreds": 0,
         "fours": 110,
-        "sixes": 163,
-        "notOuts": 79,
-        "matches": 298
+        "sixes": 168,
+        "notOuts": 84,
+        "matches": 307
       },
       "bowling": {
         "wickets": 105,
-        "overs": 221.2,
-        "economy": 8.81,
-        "average": 18.57,
+        "overs": 224.2,
+        "economy": 8.84,
+        "average": 18.88,
         "bestBowling": "5/6",
         "maidens": 3,
-        "runs": 1950,
-        "dotBalls": 586,
-        "wides": 132,
+        "runs": 1982,
+        "dotBalls": 593,
+        "wides": 135,
         "noBalls": 18,
         "threeWickets": 3,
         "fiveWickets": 1,
-        "matches": 298
+        "matches": 307
       },
       "fielding": {
-        "catches": 65,
+        "catches": 67,
         "stumpings": 3,
-        "runOuts": 18,
+        "runOuts": 21,
         "caughtBehind": 35,
-        "matches": 298
+        "matches": 307
       },
-      "lastUpdated": "2026-12-11T10:10:30.422Z",
+      "lastUpdated": "2026-12-13T06:05:28.106Z",
       "formats": {
         "box": {
           "batting": {
-            "runs": 1655,
-            "innings": 191,
-            "average": 12.26,
-            "strikeRate": 124.72,
+            "runs": 1714,
+            "innings": 199,
+            "average": 12.42,
+            "strikeRate": 123.49,
             "highestScore": "42",
             "thirties": 10,
             "fifties": 0,
             "hundreds": 0,
             "fours": 72,
-            "sixes": 142,
-            "notOuts": 56,
-            "matches": 224
+            "sixes": 147,
+            "notOuts": 61,
+            "matches": 233
           },
           "bowling": {
             "wickets": 60,
-            "overs": 123.5,
-            "economy": 10.23,
-            "average": 21.12,
+            "overs": 126.5,
+            "economy": 10.24,
+            "average": 21.65,
             "bestBowling": "3/9",
             "maidens": 2,
-            "runs": 1267,
-            "dotBalls": 299,
-            "wides": 92,
+            "runs": 1299,
+            "dotBalls": 306,
+            "wides": 95,
             "noBalls": 15,
             "threeWickets": 2,
             "fiveWickets": 0,
-            "matches": 224
+            "matches": 233
           },
           "fielding": {
-            "catches": 48,
+            "catches": 50,
             "stumpings": 3,
-            "runOuts": 16,
+            "runOuts": 19,
             "caughtBehind": 9,
-            "matches": 224
+            "matches": 233
           }
         },
         "tennis": {
@@ -3800,7 +3800,7 @@
         "caughtBehind": 0,
         "matches": 55
       },
-      "lastUpdated": "2026-12-11T10:10:30.396Z",
+      "lastUpdated": "2026-12-13T06:05:27.908Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -3882,7 +3882,7 @@
         "caughtBehind": 0,
         "matches": 8
       },
-      "lastUpdated": "2026-12-11T10:10:31.954Z",
+      "lastUpdated": "2026-12-13T06:05:43.900Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -3964,7 +3964,7 @@
         "caughtBehind": 0,
         "matches": 13
       },
-      "lastUpdated": "2026-12-11T10:10:30.485Z",
+      "lastUpdated": "2026-12-13T06:05:27.974Z",
       "formats": {
         "box": {
           "batting": {
@@ -4083,7 +4083,7 @@
         "caughtBehind": 2,
         "matches": 68
       },
-      "lastUpdated": "2026-12-11T10:10:30.542Z",
+      "lastUpdated": "2026-12-13T06:05:28.088Z",
       "formats": {
         "box": {
           "batting": {
@@ -4202,7 +4202,7 @@
         "caughtBehind": 1,
         "matches": 15
       },
-      "lastUpdated": "2026-12-11T10:10:31.878Z",
+      "lastUpdated": "2026-12-13T06:05:43.920Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -4284,7 +4284,7 @@
         "caughtBehind": 1,
         "matches": 213
       },
-      "lastUpdated": "2026-12-11T10:10:30.535Z",
+      "lastUpdated": "2026-12-13T06:05:28.449Z",
       "formats": {
         "box": {
           "batting": {
@@ -4403,7 +4403,7 @@
         "caughtBehind": 0,
         "matches": 2
       },
-      "lastUpdated": "2026-12-11T10:10:30.558Z",
+      "lastUpdated": "2026-12-13T06:05:29.434Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -4485,7 +4485,7 @@
         "caughtBehind": 0,
         "matches": 36
       },
-      "lastUpdated": "2026-12-11T10:10:30.556Z",
+      "lastUpdated": "2026-12-13T06:05:29.333Z",
       "formats": {
         "box": {
           "batting": {
@@ -4604,7 +4604,7 @@
         "caughtBehind": 2,
         "matches": 16
       },
-      "lastUpdated": "2026-12-11T10:10:30.633Z",
+      "lastUpdated": "2026-12-13T06:05:29.307Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -4686,7 +4686,7 @@
         "caughtBehind": 0,
         "matches": 8
       },
-      "lastUpdated": "2026-12-11T10:10:31.886Z",
+      "lastUpdated": "2026-12-13T06:05:46.200Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -4733,79 +4733,79 @@
       "id": "3179681",
       "name": "Prasanth",
       "batting": {
-        "runs": 2905,
-        "innings": 302,
-        "average": 17.71,
-        "strikeRate": 109.91,
+        "runs": 3006,
+        "innings": 310,
+        "average": 18.33,
+        "strikeRate": 110.51,
         "highestScore": "41",
         "thirties": 13,
         "fifties": 0,
         "hundreds": 0,
-        "fours": 182,
-        "sixes": 143,
-        "notOuts": 138,
-        "matches": 376
+        "fours": 193,
+        "sixes": 147,
+        "notOuts": 146,
+        "matches": 385
       },
       "bowling": {
-        "wickets": 239,
-        "overs": 665.5,
-        "economy": 7.76,
-        "average": 21.61,
+        "wickets": 244,
+        "overs": 682.5,
+        "economy": 7.73,
+        "average": 21.64,
         "bestBowling": "5/8",
         "maidens": 9,
-        "runs": 5164,
-        "dotBalls": 1776,
-        "wides": 494,
-        "noBalls": 137,
+        "runs": 5280,
+        "dotBalls": 1816,
+        "wides": 509,
+        "noBalls": 139,
         "threeWickets": 14,
         "fiveWickets": 1,
-        "matches": 376
+        "matches": 385
       },
       "fielding": {
-        "catches": 141,
+        "catches": 144,
         "stumpings": 1,
         "runOuts": 33,
         "caughtBehind": 1,
-        "matches": 376
+        "matches": 385
       },
-      "lastUpdated": "2026-12-11T10:10:30.744Z",
+      "lastUpdated": "2026-12-13T06:05:30.364Z",
       "formats": {
         "box": {
           "batting": {
-            "runs": 2340,
-            "innings": 229,
-            "average": 19.66,
-            "strikeRate": 116.3,
+            "runs": 2441,
+            "innings": 237,
+            "average": 20.51,
+            "strikeRate": 116.85,
             "highestScore": "41",
             "thirties": 11,
             "fifties": 0,
             "hundreds": 0,
-            "fours": 136,
-            "sixes": 134,
-            "notOuts": 110,
-            "matches": 288
+            "fours": 147,
+            "sixes": 138,
+            "notOuts": 118,
+            "matches": 297
           },
           "bowling": {
-            "wickets": 207,
-            "overs": 568,
-            "economy": 7.69,
-            "average": 21.1,
+            "wickets": 212,
+            "overs": 585,
+            "economy": 7.66,
+            "average": 21.15,
             "bestBowling": "5/8",
             "maidens": 9,
-            "runs": 4368,
-            "dotBalls": 1493,
-            "wides": 381,
-            "noBalls": 117,
+            "runs": 4484,
+            "dotBalls": 1533,
+            "wides": 396,
+            "noBalls": 119,
             "threeWickets": 10,
             "fiveWickets": 1,
-            "matches": 288
+            "matches": 297
           },
           "fielding": {
-            "catches": 105,
+            "catches": 108,
             "stumpings": 1,
             "runOuts": 25,
             "caughtBehind": 0,
-            "matches": 288
+            "matches": 297
           }
         },
         "tennis": {
@@ -4887,7 +4887,7 @@
         "caughtBehind": 2,
         "matches": 80
       },
-      "lastUpdated": "2026-12-11T10:10:30.730Z",
+      "lastUpdated": "2026-12-13T06:05:29.614Z",
       "formats": {
         "box": {
           "batting": {
@@ -4971,79 +4971,79 @@
       "id": "49792919",
       "name": "Prithivi Raj",
       "batting": {
-        "runs": 1800,
-        "innings": 151,
-        "average": 17.65,
-        "strikeRate": 124.31,
+        "runs": 1910,
+        "innings": 160,
+        "average": 17.85,
+        "strikeRate": 123.87,
         "highestScore": "59*",
-        "thirties": 11,
+        "thirties": 12,
         "fifties": 5,
         "hundreds": 0,
-        "fours": 123,
-        "sixes": 116,
-        "notOuts": 49,
-        "matches": 197
+        "fours": 131,
+        "sixes": 121,
+        "notOuts": 53,
+        "matches": 206
       },
       "bowling": {
-        "wickets": 107,
-        "overs": 289,
-        "economy": 8.77,
-        "average": 23.69,
+        "wickets": 114,
+        "overs": 302,
+        "economy": 8.76,
+        "average": 23.21,
         "bestBowling": "4/6",
-        "maidens": 9,
-        "runs": 2535,
-        "dotBalls": 779,
-        "wides": 260,
+        "maidens": 10,
+        "runs": 2646,
+        "dotBalls": 812,
+        "wides": 279,
         "noBalls": 14,
         "threeWickets": 7,
         "fiveWickets": 0,
-        "matches": 197
+        "matches": 206
       },
       "fielding": {
-        "catches": 26,
+        "catches": 28,
         "stumpings": 2,
-        "runOuts": 19,
+        "runOuts": 21,
         "caughtBehind": 4,
-        "matches": 197
+        "matches": 206
       },
-      "lastUpdated": "2026-12-11T10:10:31.108Z",
+      "lastUpdated": "2026-12-13T06:05:29.628Z",
       "formats": {
         "box": {
           "batting": {
-            "runs": 1119,
-            "innings": 102,
-            "average": 16.7,
-            "strikeRate": 124.06,
+            "runs": 1229,
+            "innings": 111,
+            "average": 17.07,
+            "strikeRate": 123.39,
             "highestScore": "54*",
-            "thirties": 6,
+            "thirties": 7,
             "fifties": 1,
             "hundreds": 0,
-            "fours": 61,
-            "sixes": 85,
-            "notOuts": 35,
-            "matches": 130
+            "fours": 69,
+            "sixes": 90,
+            "notOuts": 39,
+            "matches": 139
           },
           "bowling": {
-            "wickets": 45,
-            "overs": 153.4,
-            "economy": 10.89,
-            "average": 37.18,
+            "wickets": 52,
+            "overs": 166.4,
+            "economy": 10.7,
+            "average": 34.31,
             "bestBowling": "2/0",
-            "maidens": 3,
-            "runs": 1673,
-            "dotBalls": 363,
-            "wides": 168,
+            "maidens": 4,
+            "runs": 1784,
+            "dotBalls": 396,
+            "wides": 187,
             "noBalls": 5,
             "threeWickets": 0,
             "fiveWickets": 0,
-            "matches": 130
+            "matches": 139
           },
           "fielding": {
-            "catches": 11,
+            "catches": 13,
             "stumpings": 2,
-            "runOuts": 16,
+            "runOuts": 18,
             "caughtBehind": 4,
-            "matches": 130
+            "matches": 139
           }
         },
         "tennis": {
@@ -5087,125 +5087,6 @@
       }
     },
     {
-      "id": "53368586",
-      "name": "Puzghal",
-      "batting": {
-        "runs": 94,
-        "innings": 16,
-        "average": 9.4,
-        "strikeRate": 75.81,
-        "highestScore": "51*",
-        "thirties": 0,
-        "fifties": 1,
-        "hundreds": 0,
-        "fours": 6,
-        "sixes": 5,
-        "notOuts": 6,
-        "matches": 27
-      },
-      "bowling": {
-        "wickets": 13,
-        "overs": 20.1,
-        "economy": 9.12,
-        "average": 14.15,
-        "bestBowling": "2/6",
-        "maidens": 0,
-        "runs": 184,
-        "dotBalls": 61,
-        "wides": 32,
-        "noBalls": 4,
-        "threeWickets": 0,
-        "fiveWickets": 0,
-        "matches": 27
-      },
-      "fielding": {
-        "catches": 8,
-        "stumpings": 0,
-        "runOuts": 0,
-        "caughtBehind": 0,
-        "matches": 27
-      },
-      "lastUpdated": "2026-12-11T10:10:30.731Z",
-      "formats": {
-        "box": {
-          "batting": {
-            "runs": 9,
-            "innings": 4,
-            "average": 9,
-            "strikeRate": 50,
-            "highestScore": "5*",
-            "thirties": 0,
-            "fifties": 0,
-            "hundreds": 0,
-            "fours": 1,
-            "sixes": 0,
-            "notOuts": 3,
-            "matches": 6
-          },
-          "bowling": {
-            "wickets": 3,
-            "overs": 9,
-            "economy": 10.33,
-            "average": 31,
-            "bestBowling": "1/13",
-            "maidens": 0,
-            "runs": 93,
-            "dotBalls": 23,
-            "wides": 5,
-            "noBalls": 0,
-            "threeWickets": 0,
-            "fiveWickets": 0,
-            "matches": 6
-          },
-          "fielding": {
-            "catches": 0,
-            "stumpings": 0,
-            "runOuts": 0,
-            "caughtBehind": 0,
-            "matches": 6
-          }
-        },
-        "tennis": {
-          "batting": {
-            "runs": 85,
-            "innings": 12,
-            "average": 9.44,
-            "strikeRate": 80.19,
-            "highestScore": "51*",
-            "thirties": 0,
-            "fifties": 1,
-            "hundreds": 0,
-            "fours": 5,
-            "sixes": 5,
-            "notOuts": 3,
-            "matches": 21
-          },
-          "bowling": {
-            "wickets": 10,
-            "overs": 11.1,
-            "economy": 8.15,
-            "average": 9.1,
-            "bestBowling": "2/6",
-            "maidens": 0,
-            "runs": 91,
-            "dotBalls": 38,
-            "wides": 27,
-            "noBalls": 4,
-            "threeWickets": 0,
-            "fiveWickets": 0,
-            "matches": 21
-          },
-          "fielding": {
-            "catches": 8,
-            "stumpings": 0,
-            "runOuts": 0,
-            "caughtBehind": 0,
-            "matches": 21
-          }
-        }
-      }
-    },
-    {
       "id": "50511642",
       "name": "Rahul Gupta Crick TKM",
       "batting": {
@@ -5244,7 +5125,7 @@
         "caughtBehind": 0,
         "matches": 26
       },
-      "lastUpdated": "2026-12-11T10:10:30.820Z",
+      "lastUpdated": "2026-12-13T06:05:30.873Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -5326,7 +5207,7 @@
         "caughtBehind": 0,
         "matches": 25
       },
-      "lastUpdated": "2026-12-11T10:10:30.819Z",
+      "lastUpdated": "2026-12-13T06:05:30.711Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -5408,7 +5289,7 @@
         "caughtBehind": 0,
         "matches": 9
       },
-      "lastUpdated": "2026-12-11T10:10:31.938Z",
+      "lastUpdated": "2026-12-13T06:05:46.197Z",
       "formats": {
         "box": {
           "batting": {
@@ -5527,7 +5408,7 @@
         "caughtBehind": 0,
         "matches": 8
       },
-      "lastUpdated": "2026-12-11T10:10:30.832Z",
+      "lastUpdated": "2026-12-13T06:05:30.854Z",
       "formats": {
         "box": {
           "batting": {
@@ -5611,79 +5492,79 @@
       "id": "44877085",
       "name": "Ram Tkm Camera",
       "batting": {
-        "runs": 1783,
-        "innings": 206,
-        "average": 14.98,
-        "strikeRate": 116.61,
+        "runs": 1849,
+        "innings": 214,
+        "average": 14.91,
+        "strikeRate": 116.36,
         "highestScore": "50",
         "thirties": 6,
         "fifties": 1,
         "hundreds": 0,
-        "fours": 109,
-        "sixes": 104,
-        "notOuts": 87,
-        "matches": 268
+        "fours": 112,
+        "sixes": 108,
+        "notOuts": 90,
+        "matches": 277
       },
       "bowling": {
-        "wickets": 111,
-        "overs": 353,
-        "economy": 9.33,
-        "average": 29.68,
+        "wickets": 113,
+        "overs": 369,
+        "economy": 9.38,
+        "average": 30.63,
         "bestBowling": "3/20",
         "maidens": 3,
-        "runs": 3295,
-        "dotBalls": 856,
-        "wides": 299,
-        "noBalls": 17,
+        "runs": 3461,
+        "dotBalls": 883,
+        "wides": 323,
+        "noBalls": 20,
         "threeWickets": 2,
         "fiveWickets": 0,
-        "matches": 268
+        "matches": 277
       },
       "fielding": {
-        "catches": 90,
+        "catches": 92,
         "stumpings": 0,
-        "runOuts": 25,
+        "runOuts": 26,
         "caughtBehind": 7,
-        "matches": 268
+        "matches": 277
       },
-      "lastUpdated": "2026-12-11T10:10:31.006Z",
+      "lastUpdated": "2026-12-13T06:05:30.847Z",
       "formats": {
         "box": {
           "batting": {
-            "runs": 1210,
-            "innings": 148,
-            "average": 15.32,
-            "strikeRate": 118.05,
+            "runs": 1276,
+            "innings": 156,
+            "average": 15.19,
+            "strikeRate": 117.6,
             "highestScore": "50",
             "thirties": 3,
             "fifties": 1,
             "hundreds": 0,
-            "fours": 47,
-            "sixes": 92,
-            "notOuts": 69,
-            "matches": 199
+            "fours": 50,
+            "sixes": 96,
+            "notOuts": 72,
+            "matches": 208
           },
           "bowling": {
-            "wickets": 99,
-            "overs": 326.3,
-            "economy": 9.45,
-            "average": 31.16,
+            "wickets": 101,
+            "overs": 342.3,
+            "economy": 9.49,
+            "average": 32.19,
             "bestBowling": "3/20",
             "maidens": 3,
-            "runs": 3085,
-            "dotBalls": 777,
-            "wides": 270,
-            "noBalls": 15,
+            "runs": 3251,
+            "dotBalls": 804,
+            "wides": 294,
+            "noBalls": 18,
             "threeWickets": 2,
             "fiveWickets": 0,
-            "matches": 199
+            "matches": 208
           },
           "fielding": {
-            "catches": 67,
+            "catches": 69,
             "stumpings": 0,
-            "runOuts": 22,
+            "runOuts": 23,
             "caughtBehind": 4,
-            "matches": 199
+            "matches": 208
           }
         },
         "tennis": {
@@ -5765,7 +5646,7 @@
         "caughtBehind": 0,
         "matches": 6
       },
-      "lastUpdated": "2026-12-11T10:10:30.904Z",
+      "lastUpdated": "2026-12-13T06:05:31.847Z",
       "formats": {
         "box": {
           "batting": {
@@ -5884,7 +5765,7 @@
         "caughtBehind": 1,
         "matches": 8
       },
-      "lastUpdated": "2026-12-11T10:10:30.925Z",
+      "lastUpdated": "2026-12-13T06:05:32.165Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -5966,7 +5847,7 @@
         "caughtBehind": 0,
         "matches": 9
       },
-      "lastUpdated": "2026-12-11T10:10:30.996Z",
+      "lastUpdated": "2026-12-13T06:05:31.919Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -6048,7 +5929,7 @@
         "caughtBehind": 0,
         "matches": 5
       },
-      "lastUpdated": "2026-12-11T10:10:31.020Z",
+      "lastUpdated": "2026-12-13T06:05:31.942Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -6130,7 +6011,7 @@
         "caughtBehind": 0,
         "matches": 24
       },
-      "lastUpdated": "2026-12-11T10:10:31.964Z",
+      "lastUpdated": "2026-12-13T06:05:46.108Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -6212,7 +6093,7 @@
         "caughtBehind": 3,
         "matches": 24
       },
-      "lastUpdated": "2026-12-11T10:10:31.112Z",
+      "lastUpdated": "2026-12-13T06:05:32.462Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -6294,7 +6175,7 @@
         "caughtBehind": 0,
         "matches": 58
       },
-      "lastUpdated": "2026-12-11T10:10:31.071Z",
+      "lastUpdated": "2026-12-13T06:05:32.527Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -6341,79 +6222,79 @@
       "id": "41473993",
       "name": "Saravana Cpt",
       "batting": {
-        "runs": 5289,
-        "innings": 325,
-        "average": 25.43,
-        "strikeRate": 158.4,
+        "runs": 5453,
+        "innings": 334,
+        "average": 25.25,
+        "strikeRate": 158.79,
         "highestScore": "78*",
-        "thirties": 40,
-        "fifties": 7,
+        "thirties": 41,
+        "fifties": 8,
         "hundreds": 0,
-        "fours": 344,
-        "sixes": 403,
-        "notOuts": 117,
-        "matches": 355
+        "fours": 362,
+        "sixes": 413,
+        "notOuts": 118,
+        "matches": 364
       },
       "bowling": {
-        "wickets": 34,
-        "overs": 100.1,
-        "economy": 8.01,
-        "average": 23.59,
+        "wickets": 35,
+        "overs": 105.1,
+        "economy": 7.95,
+        "average": 23.89,
         "bestBowling": "2/3",
         "maidens": 4,
-        "runs": 802,
-        "dotBalls": 266,
-        "wides": 61,
-        "noBalls": 13,
+        "runs": 836,
+        "dotBalls": 276,
+        "wides": 62,
+        "noBalls": 15,
         "threeWickets": 0,
         "fiveWickets": 0,
-        "matches": 355
+        "matches": 364
       },
       "fielding": {
         "catches": 105,
-        "stumpings": 7,
+        "stumpings": 8,
         "runOuts": 29,
         "caughtBehind": 9,
-        "matches": 355
+        "matches": 364
       },
-      "lastUpdated": "2026-12-11T10:10:31.120Z",
+      "lastUpdated": "2026-12-13T06:05:32.511Z",
       "formats": {
         "box": {
           "batting": {
-            "runs": 4926,
-            "innings": 304,
-            "average": 25.39,
-            "strikeRate": 157.63,
+            "runs": 5090,
+            "innings": 313,
+            "average": 25.2,
+            "strikeRate": 158.07,
             "highestScore": "78*",
-            "thirties": 38,
-            "fifties": 6,
+            "thirties": 39,
+            "fifties": 7,
             "hundreds": 0,
-            "fours": 312,
-            "sixes": 378,
-            "notOuts": 110,
-            "matches": 331
+            "fours": 330,
+            "sixes": 388,
+            "notOuts": 111,
+            "matches": 340
           },
           "bowling": {
-            "wickets": 28,
-            "overs": 90.1,
-            "economy": 8.13,
-            "average": 26.18,
+            "wickets": 29,
+            "overs": 95.1,
+            "economy": 8.06,
+            "average": 26.45,
             "bestBowling": "2/3",
             "maidens": 4,
-            "runs": 733,
-            "dotBalls": 244,
-            "wides": 57,
-            "noBalls": 13,
+            "runs": 767,
+            "dotBalls": 254,
+            "wides": 58,
+            "noBalls": 15,
             "threeWickets": 0,
             "fiveWickets": 0,
-            "matches": 331
+            "matches": 340
           },
           "fielding": {
             "catches": 94,
-            "stumpings": 7,
+            "stumpings": 8,
             "runOuts": 29,
             "caughtBehind": 9,
-            "matches": 331
+            "matches": 340
           }
         },
         "tennis": {
@@ -6495,7 +6376,7 @@
         "caughtBehind": 0,
         "matches": 1
       },
-      "lastUpdated": "2026-12-11T10:10:31.248Z",
+      "lastUpdated": "2026-12-13T06:05:32.802Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -6542,79 +6423,79 @@
       "id": "52078574",
       "name": "Shanmugam",
       "batting": {
-        "runs": 551,
-        "innings": 75,
-        "average": 13.78,
-        "strikeRate": 115.03,
+        "runs": 599,
+        "innings": 84,
+        "average": 13.31,
+        "strikeRate": 112.81,
         "highestScore": "45*",
         "thirties": 4,
         "fifties": 0,
         "hundreds": 0,
-        "fours": 35,
-        "sixes": 33,
-        "notOuts": 35,
-        "matches": 130
+        "fours": 37,
+        "sixes": 35,
+        "notOuts": 39,
+        "matches": 139
       },
       "bowling": {
         "wickets": 39,
-        "overs": 94.3,
-        "economy": 9.25,
-        "average": 22.41,
+        "overs": 97.3,
+        "economy": 9.47,
+        "average": 23.67,
         "bestBowling": "4/13",
         "maidens": 1,
-        "runs": 874,
-        "dotBalls": 243,
-        "wides": 98,
+        "runs": 923,
+        "dotBalls": 246,
+        "wides": 103,
         "noBalls": 10,
         "threeWickets": 3,
         "fiveWickets": 0,
-        "matches": 130
+        "matches": 139
       },
       "fielding": {
-        "catches": 41,
+        "catches": 49,
         "stumpings": 1,
-        "runOuts": 10,
+        "runOuts": 13,
         "caughtBehind": 1,
-        "matches": 130
+        "matches": 139
       },
-      "lastUpdated": "2026-12-11T10:10:31.277Z",
+      "lastUpdated": "2026-12-13T06:05:33.044Z",
       "formats": {
         "box": {
           "batting": {
-            "runs": 479,
-            "innings": 61,
-            "average": 15.45,
-            "strikeRate": 124.74,
+            "runs": 527,
+            "innings": 70,
+            "average": 14.64,
+            "strikeRate": 120.87,
             "highestScore": "45*",
             "thirties": 4,
             "fifties": 0,
             "hundreds": 0,
-            "fours": 33,
-            "sixes": 30,
-            "notOuts": 30,
-            "matches": 102
+            "fours": 35,
+            "sixes": 32,
+            "notOuts": 34,
+            "matches": 111
           },
           "bowling": {
             "wickets": 16,
-            "overs": 54.3,
-            "economy": 11.14,
-            "average": 37.94,
+            "overs": 57.3,
+            "economy": 11.41,
+            "average": 41,
             "bestBowling": "2/2",
             "maidens": 1,
-            "runs": 607,
-            "dotBalls": 113,
-            "wides": 40,
+            "runs": 656,
+            "dotBalls": 116,
+            "wides": 45,
             "noBalls": 5,
             "threeWickets": 0,
             "fiveWickets": 0,
-            "matches": 102
+            "matches": 111
           },
           "fielding": {
-            "catches": 31,
+            "catches": 39,
             "stumpings": 1,
-            "runOuts": 10,
+            "runOuts": 13,
             "caughtBehind": 1,
-            "matches": 102
+            "matches": 111
           }
         },
         "tennis": {
@@ -6696,7 +6577,7 @@
         "caughtBehind": 1,
         "matches": 81
       },
-      "lastUpdated": "2026-12-11T10:10:31.189Z",
+      "lastUpdated": "2026-12-13T06:05:33.007Z",
       "formats": {
         "box": {
           "batting": {
@@ -6815,7 +6696,7 @@
         "caughtBehind": 2,
         "matches": 5
       },
-      "lastUpdated": "2026-12-11T10:10:31.952Z",
+      "lastUpdated": "2026-12-13T06:05:51.278Z",
       "formats": {
         "box": {
           "batting": {
@@ -6934,7 +6815,7 @@
         "caughtBehind": 0,
         "matches": 7
       },
-      "lastUpdated": "2026-12-11T10:10:31.322Z",
+      "lastUpdated": "2026-12-13T06:05:32.913Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -7016,7 +6897,7 @@
         "caughtBehind": 0,
         "matches": 4
       },
-      "lastUpdated": "2026-12-11T10:10:31.283Z",
+      "lastUpdated": "2026-12-13T06:05:34.265Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -7098,7 +6979,7 @@
         "caughtBehind": 5,
         "matches": 96
       },
-      "lastUpdated": "2026-12-11T10:10:31.550Z",
+      "lastUpdated": "2026-12-13T06:05:34.002Z",
       "formats": {
         "box": {
           "batting": {
@@ -7217,7 +7098,7 @@
         "caughtBehind": 0,
         "matches": 23
       },
-      "lastUpdated": "2026-12-11T10:10:32.082Z",
+      "lastUpdated": "2026-12-13T06:05:53.694Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -7299,7 +7180,7 @@
         "caughtBehind": 0,
         "matches": 2
       },
-      "lastUpdated": "2026-12-11T10:10:31.350Z",
+      "lastUpdated": "2026-12-13T06:05:34.123Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -7381,7 +7262,7 @@
         "caughtBehind": 16,
         "matches": 297
       },
-      "lastUpdated": "2026-12-11T10:10:31.439Z",
+      "lastUpdated": "2026-12-13T06:05:34.117Z",
       "formats": {
         "box": {
           "batting": {
@@ -7462,88 +7343,6 @@
       }
     },
     {
-      "id": "53476447",
-      "name": "Vijay",
-      "batting": {
-        "runs": 12,
-        "innings": 5,
-        "average": 3,
-        "strikeRate": 50,
-        "highestScore": "7",
-        "thirties": 0,
-        "fifties": 0,
-        "hundreds": 0,
-        "fours": 0,
-        "sixes": 0,
-        "notOuts": 1,
-        "matches": 8
-      },
-      "bowling": {
-        "wickets": 11,
-        "overs": 11.1,
-        "economy": 5.55,
-        "average": 5.64,
-        "bestBowling": "3/4",
-        "maidens": 0,
-        "runs": 62,
-        "dotBalls": 45,
-        "wides": 20,
-        "noBalls": 1,
-        "threeWickets": 1,
-        "fiveWickets": 0,
-        "matches": 8
-      },
-      "fielding": {
-        "catches": 3,
-        "stumpings": 0,
-        "runOuts": 0,
-        "caughtBehind": 0,
-        "matches": 8
-      },
-      "lastUpdated": "2026-12-11T10:10:31.441Z",
-      "formats": {
-        "box": {},
-        "tennis": {
-          "batting": {
-            "runs": 12,
-            "innings": 5,
-            "average": 3,
-            "strikeRate": 50,
-            "highestScore": "7",
-            "thirties": 0,
-            "fifties": 0,
-            "hundreds": 0,
-            "fours": 0,
-            "sixes": 0,
-            "notOuts": 1,
-            "matches": 8
-          },
-          "bowling": {
-            "wickets": 11,
-            "overs": 11.1,
-            "economy": 5.55,
-            "average": 5.64,
-            "bestBowling": "3/4",
-            "maidens": 0,
-            "runs": 62,
-            "dotBalls": 45,
-            "wides": 20,
-            "noBalls": 1,
-            "threeWickets": 1,
-            "fiveWickets": 0,
-            "matches": 8
-          },
-          "fielding": {
-            "catches": 3,
-            "stumpings": 0,
-            "runOuts": 0,
-            "caughtBehind": 0,
-            "matches": 8
-          }
-        }
-      }
-    },
-    {
       "id": "13277087",
       "name": "Vijay",
       "batting": {
@@ -7582,7 +7381,7 @@
         "caughtBehind": 0,
         "matches": 7
       },
-      "lastUpdated": "2026-12-11T10:10:31.520Z",
+      "lastUpdated": "2026-12-13T06:05:34.298Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -7626,6 +7425,88 @@
       }
     },
     {
+      "id": "53476447",
+      "name": "Vijay",
+      "batting": {
+        "runs": 12,
+        "innings": 5,
+        "average": 3,
+        "strikeRate": 50,
+        "highestScore": "7",
+        "thirties": 0,
+        "fifties": 0,
+        "hundreds": 0,
+        "fours": 0,
+        "sixes": 0,
+        "notOuts": 1,
+        "matches": 8
+      },
+      "bowling": {
+        "wickets": 11,
+        "overs": 11.1,
+        "economy": 5.55,
+        "average": 5.64,
+        "bestBowling": "3/4",
+        "maidens": 0,
+        "runs": 62,
+        "dotBalls": 45,
+        "wides": 20,
+        "noBalls": 1,
+        "threeWickets": 1,
+        "fiveWickets": 0,
+        "matches": 8
+      },
+      "fielding": {
+        "catches": 3,
+        "stumpings": 0,
+        "runOuts": 0,
+        "caughtBehind": 0,
+        "matches": 8
+      },
+      "lastUpdated": "2026-12-13T06:05:36.316Z",
+      "formats": {
+        "box": {},
+        "tennis": {
+          "batting": {
+            "runs": 12,
+            "innings": 5,
+            "average": 3,
+            "strikeRate": 50,
+            "highestScore": "7",
+            "thirties": 0,
+            "fifties": 0,
+            "hundreds": 0,
+            "fours": 0,
+            "sixes": 0,
+            "notOuts": 1,
+            "matches": 8
+          },
+          "bowling": {
+            "wickets": 11,
+            "overs": 11.1,
+            "economy": 5.55,
+            "average": 5.64,
+            "bestBowling": "3/4",
+            "maidens": 0,
+            "runs": 62,
+            "dotBalls": 45,
+            "wides": 20,
+            "noBalls": 1,
+            "threeWickets": 1,
+            "fiveWickets": 0,
+            "matches": 8
+          },
+          "fielding": {
+            "catches": 3,
+            "stumpings": 0,
+            "runOuts": 0,
+            "caughtBehind": 0,
+            "matches": 8
+          }
+        }
+      }
+    },
+    {
       "id": "49015980",
       "name": "Vijay TKM",
       "batting": {
@@ -7664,7 +7545,7 @@
         "caughtBehind": 0,
         "matches": 13
       },
-      "lastUpdated": "2026-12-11T10:10:32.039Z",
+      "lastUpdated": "2026-12-13T06:05:52.535Z",
       "formats": {
         "box": {
           "batting": {
@@ -7783,7 +7664,7 @@
         "caughtBehind": 0,
         "matches": 0
       },
-      "lastUpdated": "2026-12-11T10:10:31.528Z"
+      "lastUpdated": "2026-12-13T06:05:36.312Z"
     },
     {
       "id": "23651211",
@@ -7824,7 +7705,7 @@
         "caughtBehind": 0,
         "matches": 1
       },
-      "lastUpdated": "2026-12-11T10:10:31.514Z",
+      "lastUpdated": "2026-12-13T06:05:36.314Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -7906,7 +7787,7 @@
         "caughtBehind": 5,
         "matches": 235
       },
-      "lastUpdated": "2026-12-11T10:10:31.613Z",
+      "lastUpdated": "2026-12-13T06:05:36.316Z",
       "formats": {
         "box": {
           "batting": {
@@ -8025,7 +7906,7 @@
         "caughtBehind": 0,
         "matches": 20
       },
-      "lastUpdated": "2026-12-11T10:10:31.608Z",
+      "lastUpdated": "2026-12-13T06:05:40.412Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -8107,7 +7988,7 @@
         "caughtBehind": 0,
         "matches": 8
       },
-      "lastUpdated": "2026-12-11T10:10:32.030Z",
+      "lastUpdated": "2026-12-13T06:05:56.726Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -8189,7 +8070,7 @@
         "caughtBehind": 0,
         "matches": 51
       },
-      "lastUpdated": "2026-12-11T10:10:32.105Z",
+      "lastUpdated": "2026-12-13T06:05:57.877Z",
       "formats": {
         "box": {
           "batting": {
@@ -8249,8 +8130,8 @@
         "3224827",
         "30000671",
         "52912684",
-        "43668809",
         "52078574",
+        "43668809",
         "3224791",
         "50511636",
         "44877094",
@@ -8258,9 +8139,9 @@
         "3224839",
         "41474287",
         "50519541",
+        "3224203",
         "51293275",
         "41832657",
-        "3224203",
         "3224824",
         "22159981",
         "42047823",
@@ -8271,8 +8152,8 @@
         "13277087",
         "49792951",
         "53368586",
-        "51564179",
         "37775058",
+        "51564179",
         "3224789",
         "52294685",
         "50519480",
@@ -8283,24 +8164,25 @@
         "52858716",
         "51020763",
         "50511639",
-        "3224806",
         "38457602",
+        "3224806",
         "53847302",
         "32928266",
         "49129928",
         "40398708",
+        "55161960",
         "42504857",
         "3224846",
-        "55161960",
         "1317491",
         "43862252",
         "46171603",
+        "10288969",
         "43184469",
+        "55161893",
         "50749965",
         "52294797",
         "52294741",
         "48658210",
-        "55161893",
         "53476447",
         "49792859",
         "30004585",
@@ -8330,20 +8212,20 @@
         "49792919",
         "41473990",
         "3224846",
+        "52912684",
         "50519541",
         "50519348",
-        "52912684",
-        "44877085",
         "40398708",
-        "52078574",
+        "44877085",
+        "3227167",
         "3224791",
+        "52078574",
         "42504857",
         "38457602",
         "48320216",
-        "3227167",
         "41473993",
-        "53368586",
         "51564179",
+        "53368586",
         "3224827",
         "43183920",
         "3224839",
@@ -8355,11 +8237,11 @@
         "3224806",
         "53476447",
         "44877094",
+        "52858716",
         "51293275",
         "41474287",
-        "52858716",
-        "46171603",
         "55161893",
+        "46171603",
         "43862252",
         "32928266",
         "55161960",
@@ -8388,6 +8270,7 @@
         "50511642",
         "52294685",
         "23047857",
+        "10288969",
         "30004585",
         "51020763",
         "22159981",
@@ -8409,18 +8292,18 @@
         "41473990",
         "30000671",
         "41473991",
+        "41474289",
         "41474287",
         "3224827",
-        "41474289",
-        "49792919",
         "52078574",
+        "49792919",
         "42047823",
         "3224203",
         "3224791",
         "3224824",
+        "52912684",
         "43668809",
         "50511636",
-        "52912684",
         "52858716",
         "43183920",
         "44877094",
@@ -8436,10 +8319,10 @@
         "41832657",
         "42504857",
         "22159981",
+        "3224846",
         "53847302",
         "32005843",
         "50749899",
-        "3224846",
         "43184469",
         "38457602",
         "50519480",
@@ -8476,6 +8359,7 @@
         "9436096",
         "55161893",
         "51293275",
+        "10288969",
         "51565843",
         "50519307",
         "23651211",
@@ -8499,19 +8383,19 @@
         "3224203",
         "52078574",
         "3224791",
-        "50519348",
         "3224839",
+        "50519348",
         "44877094",
         "43183920",
         "42047823",
         "53368586",
         "51564179",
-        "41474287",
         "3227167",
+        "41474287",
         "48320216",
         "38457602",
-        "3224846",
         "50749899",
+        "3224846",
         "52858716"
       ]
     },
@@ -8521,16 +8405,16 @@
         "41473993",
         "3224784",
         "41474289",
-        "3224822",
         "3179681",
+        "3224822",
         "41473991",
         "41473990",
-        "44877085",
         "49792919",
+        "44877085",
         "30000671",
         "3224827",
-        "43668809",
         "52078574",
+        "43668809",
         "52912684",
         "49015980",
         "41474287",
@@ -8572,11 +8456,11 @@
         "43183920",
         "43668809",
         "41832657",
-        "42047823",
         "49015980",
+        "42047823",
         "32928266",
-        "3224839",
         "49792919",
+        "3224839",
         "43862252",
         "38457602",
         "3224789",
@@ -8584,11 +8468,11 @@
         "3224846",
         "44877094",
         "52078574",
+        "52858716",
         "43184469",
         "41833160",
         "41474287",
         "3224203",
-        "52858716",
         "52912684",
         "48658210",
         "37775058",
@@ -8650,8 +8534,8 @@
         "3224827",
         "49792919",
         "43668809",
-        "49015980",
         "52078574",
+        "49015980",
         "3224839",
         "43183920",
         "41832657",
@@ -8661,9 +8545,9 @@
         "38457602",
         "32928266",
         "3224203",
+        "52858716",
         "52912684",
         "3224789",
-        "52858716",
         "43862252"
       ]
     },
@@ -8674,57 +8558,57 @@
         "41474289",
         "3224822",
         "41473993",
-        "41473990",
-        "44877085",
         "52912684",
+        "44877085",
+        "41473990",
         "3224784",
-        "3179681",
         "3224791",
+        "3179681",
         "50511636",
         "3224827",
+        "3224203",
         "41473991",
         "13277087",
         "44877094",
-        "3224203",
         "3224824",
         "50519541",
         "51293275",
         "3224839",
         "32005843",
         "50519348",
-        "51564179",
         "22159981",
+        "51564179",
         "41832657",
         "30000671",
         "53368586",
-        "42047823",
         "49792951",
+        "42047823",
         "50519480",
         "50511639",
         "52294685",
+        "55161960",
         "53847302",
         "50511642",
         "41474287",
         "42504857",
-        "52078574",
         "48320216",
+        "52078574",
         "3224789",
         "1317491",
         "51020763",
-        "55161960",
         "50749899",
         "3224806",
-        "49129928",
         "40398708",
+        "49129928",
         "3224846",
         "50749965",
+        "55161893",
         "52858716",
         "49015980",
         "3227167",
         "52294797",
         "52294741",
         "32928266",
-        "55161893",
         "53476447",
         "43668809",
         "37775058",
@@ -8737,6 +8621,7 @@
         "43183920",
         "51565843",
         "9436096",
+        "10288969",
         "39280713",
         "52501921",
         "23047857",
@@ -8752,8 +8637,8 @@
         "3224784",
         "3224822",
         "50519348",
-        "41473990",
         "52912684",
+        "41473990",
         "52078574",
         "3179681",
         "50519541",
@@ -8761,13 +8646,13 @@
         "40398708",
         "42504857",
         "3224791",
-        "55161960",
         "3224846",
         "48320216",
         "51564179",
         "30000671",
-        "41474289",
         "3224806",
+        "41474289",
+        "55161960",
         "53368586",
         "32005843",
         "41473993",
@@ -8778,9 +8663,9 @@
         "49015980",
         "3224839",
         "3224824",
-        "55161893",
         "50749899",
         "53847302",
+        "55161893",
         "3224827",
         "31974223",
         "44877094",
@@ -8810,6 +8695,7 @@
         "50511642",
         "52294685",
         "23047857",
+        "10288969",
         "30004585",
         "51020763",
         "22159981",
@@ -8828,13 +8714,13 @@
         "3224203",
         "3224824",
         "44877085",
+        "3224784",
         "50511636",
         "3224822",
-        "3224784",
+        "41474289",
         "52912684",
         "41473990",
         "49792919",
-        "41474289",
         "31974223",
         "51564179",
         "50519348",
@@ -8893,6 +8779,7 @@
         "55161893",
         "43183920",
         "51293275",
+        "10288969",
         "51565843",
         "50519307",
         "43668809",
@@ -8902,14 +8789,14 @@
       "allrounder": [
         "49792919",
         "3224822",
-        "50511636",
         "3224784",
-        "41473990",
-        "3224203",
+        "50511636",
         "52912684",
+        "3224203",
+        "41473990",
         "41474289",
-        "41473993",
         "3179681",
+        "41473993",
         "31974223",
         "3224791",
         "44877085",
@@ -8925,6 +8812,7 @@
         "30000671",
         "53368586",
         "52078574",
+        "55161960",
         "42504857",
         "48320216",
         "53847302",
@@ -8932,6 +8820,7 @@
         "50749899",
         "3224846",
         "53476447",
+        "55161893",
         "3227167",
         "52858716",
         "3224789",
