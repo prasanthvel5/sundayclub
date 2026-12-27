@@ -2,8 +2,8 @@
 const dashboardData = {
   "teamName": "Sunday Club",
   "teamId": "10442708",
-  "lastSync": "2026-12-26T12:00:37.446Z",
-  "totalPlayers": 87,
+  "lastSync": "2026-12-27T06:37:53.553Z",
+  "totalPlayers": 89,
   "players": [
     {
       "id": "52294797",
@@ -44,7 +44,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 6
       },
-      "lastUpdated": "2026-12-26T12:00:36.888Z",
+      "lastUpdated": "2026-12-27T06:37:52.937Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -126,7 +126,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 10
       },
-      "lastUpdated": "2026-12-26T12:00:35.103Z",
+      "lastUpdated": "2026-12-27T06:37:50.703Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -208,7 +208,7 @@ const dashboardData = {
         "caughtBehind": 2,
         "matches": 49
       },
-      "lastUpdated": "2026-12-26T12:00:34.988Z",
+      "lastUpdated": "2026-12-27T06:37:50.832Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -266,7 +266,7 @@ const dashboardData = {
         "fours": 214,
         "sixes": 11,
         "notOuts": 34,
-        "matches": 213
+        "matches": 214
       },
       "bowling": {
         "wickets": 199,
@@ -281,16 +281,16 @@ const dashboardData = {
         "noBalls": 48,
         "threeWickets": 13,
         "fiveWickets": 4,
-        "matches": 213
+        "matches": 214
       },
       "fielding": {
         "catches": 81,
         "stumpings": 0,
         "runOuts": 19,
         "caughtBehind": 0,
-        "matches": 213
+        "matches": 214
       },
-      "lastUpdated": "2026-12-26T12:00:35.349Z",
+      "lastUpdated": "2026-12-27T06:37:51.219Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -372,7 +372,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 3
       },
-      "lastUpdated": "2026-12-26T12:00:34.982Z",
+      "lastUpdated": "2026-12-27T06:37:50.716Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -454,7 +454,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 6
       },
-      "lastUpdated": "2026-12-26T12:00:35.177Z",
+      "lastUpdated": "2026-12-27T06:37:50.769Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -536,7 +536,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 365
       },
-      "lastUpdated": "2026-12-26T12:00:35.661Z",
+      "lastUpdated": "2026-12-27T06:37:51.419Z",
       "formats": {
         "box": {
           "batting": {
@@ -655,7 +655,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 2
       },
-      "lastUpdated": "2026-12-26T12:00:35.170Z",
+      "lastUpdated": "2026-12-27T06:37:51.118Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -737,7 +737,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 8
       },
-      "lastUpdated": "2026-12-26T12:00:35.242Z",
+      "lastUpdated": "2026-12-27T06:37:50.910Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -819,7 +819,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 25
       },
-      "lastUpdated": "2026-12-26T12:00:35.255Z",
+      "lastUpdated": "2026-12-27T06:37:50.980Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -901,7 +901,7 @@ const dashboardData = {
         "caughtBehind": 2,
         "matches": 159
       },
-      "lastUpdated": "2026-12-26T12:00:35.487Z",
+      "lastUpdated": "2026-12-27T06:37:51.228Z",
       "formats": {
         "box": {
           "batting": {
@@ -1020,7 +1020,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 1
       },
-      "lastUpdated": "2026-12-26T12:00:35.344Z",
+      "lastUpdated": "2026-12-27T06:37:51.173Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -1067,80 +1067,80 @@ const dashboardData = {
       "id": "3224791",
       "name": "Das",
       "batting": {
-        "runs": 532,
-        "innings": 44,
-        "average": 17.73,
-        "strikeRate": 106.4,
+        "runs": 566,
+        "innings": 46,
+        "average": 17.69,
+        "strikeRate": 107.6,
         "highestScore": "36",
         "thirties": 1,
         "fifties": 0,
         "hundreds": 0,
-        "fours": 49,
-        "sixes": 15,
+        "fours": 50,
+        "sixes": 18,
         "notOuts": 14,
-        "matches": 53
+        "matches": 55
       },
       "bowling": {
         "wickets": 27,
-        "overs": 65,
-        "economy": 7.31,
-        "average": 17.59,
+        "overs": 68,
+        "economy": 7.51,
+        "average": 18.93,
         "bestBowling": "3/12",
         "maidens": 3,
-        "runs": 475,
-        "dotBalls": 189,
+        "runs": 511,
+        "dotBalls": 195,
         "wides": 34,
         "noBalls": 4,
         "threeWickets": 1,
         "fiveWickets": 0,
-        "matches": 53
+        "matches": 55
       },
       "fielding": {
         "catches": 25,
         "stumpings": 0,
         "runOuts": 8,
         "caughtBehind": 1,
-        "matches": 53
+        "matches": 55
       },
-      "lastUpdated": "2026-12-26T12:00:35.422Z",
+      "lastUpdated": "2026-12-27T06:37:51.251Z",
       "formats": {
         "box": {},
         "tennis": {
           "batting": {
-            "runs": 532,
-            "innings": 44,
-            "average": 17.73,
-            "strikeRate": 106.4,
+            "runs": 566,
+            "innings": 46,
+            "average": 17.69,
+            "strikeRate": 107.6,
             "highestScore": "36",
             "thirties": 1,
             "fifties": 0,
             "hundreds": 0,
-            "fours": 49,
-            "sixes": 15,
+            "fours": 50,
+            "sixes": 18,
             "notOuts": 14,
-            "matches": 53
+            "matches": 55
           },
           "bowling": {
             "wickets": 27,
-            "overs": 65,
-            "economy": 7.31,
-            "average": 17.59,
+            "overs": 68,
+            "economy": 7.51,
+            "average": 18.93,
             "bestBowling": "3/12",
             "maidens": 3,
-            "runs": 475,
-            "dotBalls": 189,
+            "runs": 511,
+            "dotBalls": 195,
             "wides": 34,
             "noBalls": 4,
             "threeWickets": 1,
             "fiveWickets": 0,
-            "matches": 53
+            "matches": 55
           },
           "fielding": {
             "catches": 25,
             "stumpings": 0,
             "runOuts": 8,
             "caughtBehind": 1,
-            "matches": 53
+            "matches": 55
           }
         }
       }
@@ -1184,7 +1184,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 15
       },
-      "lastUpdated": "2026-12-26T12:00:35.474Z",
+      "lastUpdated": "2026-12-27T06:37:51.299Z",
       "formats": {
         "box": {
           "batting": {
@@ -1303,7 +1303,7 @@ const dashboardData = {
         "caughtBehind": 3,
         "matches": 77
       },
-      "lastUpdated": "2026-12-26T12:00:35.549Z",
+      "lastUpdated": "2026-12-27T06:37:51.317Z",
       "formats": {
         "box": {
           "batting": {
@@ -1422,7 +1422,7 @@ const dashboardData = {
         "caughtBehind": 6,
         "matches": 199
       },
-      "lastUpdated": "2026-12-26T12:00:35.578Z",
+      "lastUpdated": "2026-12-27T06:37:51.427Z",
       "formats": {
         "box": {
           "batting": {
@@ -1506,80 +1506,80 @@ const dashboardData = {
       "id": "51564179",
       "name": "Don",
       "batting": {
-        "runs": 244,
-        "innings": 47,
-        "average": 7.18,
-        "strikeRate": 65.07,
+        "runs": 258,
+        "innings": 49,
+        "average": 7.37,
+        "strikeRate": 65.48,
         "highestScore": "22",
         "thirties": 0,
         "fifties": 0,
         "hundreds": 0,
-        "fours": 17,
+        "fours": 19,
         "sixes": 6,
-        "notOuts": 13,
-        "matches": 55
+        "notOuts": 14,
+        "matches": 57
       },
       "bowling": {
-        "wickets": 25,
-        "overs": 95.3,
-        "economy": 6.95,
-        "average": 26.56,
+        "wickets": 26,
+        "overs": 99.3,
+        "economy": 7.05,
+        "average": 26.96,
         "bestBowling": "2/8",
         "maidens": 0,
-        "runs": 664,
-        "dotBalls": 259,
+        "runs": 701,
+        "dotBalls": 266,
         "wides": 65,
         "noBalls": 4,
         "threeWickets": 0,
         "fiveWickets": 0,
-        "matches": 55
+        "matches": 57
       },
       "fielding": {
         "catches": 9,
         "stumpings": 0,
         "runOuts": 3,
         "caughtBehind": 0,
-        "matches": 55
+        "matches": 57
       },
-      "lastUpdated": "2026-12-26T12:00:36.955Z",
+      "lastUpdated": "2026-12-27T06:37:52.995Z",
       "formats": {
         "box": {},
         "tennis": {
           "batting": {
-            "runs": 244,
-            "innings": 47,
-            "average": 7.18,
-            "strikeRate": 65.07,
+            "runs": 258,
+            "innings": 49,
+            "average": 7.37,
+            "strikeRate": 65.48,
             "highestScore": "22",
             "thirties": 0,
             "fifties": 0,
             "hundreds": 0,
-            "fours": 17,
+            "fours": 19,
             "sixes": 6,
-            "notOuts": 13,
-            "matches": 55
+            "notOuts": 14,
+            "matches": 57
           },
           "bowling": {
-            "wickets": 25,
-            "overs": 95.3,
-            "economy": 6.95,
-            "average": 26.56,
+            "wickets": 26,
+            "overs": 99.3,
+            "economy": 7.05,
+            "average": 26.96,
             "bestBowling": "2/8",
             "maidens": 0,
-            "runs": 664,
-            "dotBalls": 259,
+            "runs": 701,
+            "dotBalls": 266,
             "wides": 65,
             "noBalls": 4,
             "threeWickets": 0,
             "fiveWickets": 0,
-            "matches": 55
+            "matches": 57
           },
           "fielding": {
             "catches": 9,
             "stumpings": 0,
             "runOuts": 3,
             "caughtBehind": 0,
-            "matches": 55
+            "matches": 57
           }
         }
       }
@@ -1623,7 +1623,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 14
       },
-      "lastUpdated": "2026-12-26T12:00:35.546Z",
+      "lastUpdated": "2026-12-27T06:37:51.359Z",
       "formats": {
         "box": {
           "batting": {
@@ -1705,7 +1705,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 77
       },
-      "lastUpdated": "2026-12-26T12:00:35.707Z",
+      "lastUpdated": "2026-12-27T06:37:51.474Z",
       "formats": {
         "box": {
           "batting": {
@@ -1824,7 +1824,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 48
       },
-      "lastUpdated": "2026-12-26T12:00:35.754Z",
+      "lastUpdated": "2026-12-27T06:37:51.491Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -1906,7 +1906,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 4
       },
-      "lastUpdated": "2026-12-26T12:00:36.945Z",
+      "lastUpdated": "2026-12-27T06:37:53.007Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -1988,7 +1988,7 @@ const dashboardData = {
         "caughtBehind": 1,
         "matches": 91
       },
-      "lastUpdated": "2026-12-26T12:00:35.782Z",
+      "lastUpdated": "2026-12-27T06:37:51.507Z",
       "formats": {
         "box": {
           "batting": {
@@ -2107,7 +2107,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 73
       },
-      "lastUpdated": "2026-12-26T12:00:35.738Z",
+      "lastUpdated": "2026-12-27T06:37:51.616Z",
       "formats": {
         "box": {
           "batting": {
@@ -2226,7 +2226,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 4
       },
-      "lastUpdated": "2026-12-26T12:00:36.946Z",
+      "lastUpdated": "2026-12-27T06:37:53.030Z",
       "formats": {
         "box": {
           "batting": {
@@ -2273,42 +2273,42 @@ const dashboardData = {
       "id": "52912684",
       "name": "Inba Kumar",
       "batting": {
-        "runs": 552,
-        "innings": 38,
-        "average": 29.05,
-        "strikeRate": 120.26,
+        "runs": 574,
+        "innings": 40,
+        "average": 27.33,
+        "strikeRate": 119.09,
         "highestScore": "51*",
         "thirties": 5,
         "fifties": 1,
         "hundreds": 0,
-        "fours": 25,
-        "sixes": 47,
+        "fours": 26,
+        "sixes": 48,
         "notOuts": 19,
-        "matches": 49
+        "matches": 51
       },
       "bowling": {
-        "wickets": 51,
-        "overs": 100.3,
-        "economy": 5.84,
-        "average": 11.51,
+        "wickets": 52,
+        "overs": 106.3,
+        "economy": 5.83,
+        "average": 11.94,
         "bestBowling": "5/9",
         "maidens": 2,
-        "runs": 587,
-        "dotBalls": 334,
-        "wides": 81,
+        "runs": 621,
+        "dotBalls": 351,
+        "wides": 83,
         "noBalls": 2,
         "threeWickets": 3,
         "fiveWickets": 1,
-        "matches": 49
+        "matches": 51
       },
       "fielding": {
-        "catches": 21,
+        "catches": 22,
         "stumpings": 0,
         "runOuts": 4,
         "caughtBehind": 1,
-        "matches": 49
+        "matches": 51
       },
-      "lastUpdated": "2026-12-26T12:00:35.778Z",
+      "lastUpdated": "2026-12-27T06:37:51.548Z",
       "formats": {
         "box": {
           "batting": {
@@ -2350,40 +2350,40 @@ const dashboardData = {
         },
         "tennis": {
           "batting": {
-            "runs": 450,
-            "innings": 32,
-            "average": 28.13,
-            "strikeRate": 118.42,
+            "runs": 472,
+            "innings": 34,
+            "average": 26.22,
+            "strikeRate": 117.12,
             "highestScore": "51*",
             "thirties": 4,
             "fifties": 1,
             "hundreds": 0,
-            "fours": 19,
-            "sixes": 37,
+            "fours": 20,
+            "sixes": 38,
             "notOuts": 16,
-            "matches": 43
+            "matches": 45
           },
           "bowling": {
-            "wickets": 50,
-            "overs": 89.3,
-            "economy": 5.36,
-            "average": 9.6,
+            "wickets": 51,
+            "overs": 95.3,
+            "economy": 5.38,
+            "average": 10.08,
             "bestBowling": "5/9",
             "maidens": 1,
-            "runs": 480,
-            "dotBalls": 308,
-            "wides": 74,
+            "runs": 514,
+            "dotBalls": 325,
+            "wides": 76,
             "noBalls": 1,
             "threeWickets": 3,
             "fiveWickets": 1,
-            "matches": 43
+            "matches": 45
           },
           "fielding": {
-            "catches": 20,
+            "catches": 21,
             "stumpings": 0,
             "runOuts": 2,
             "caughtBehind": 1,
-            "matches": 43
+            "matches": 45
           }
         }
       }
@@ -2427,7 +2427,7 @@ const dashboardData = {
         "caughtBehind": 1,
         "matches": 32
       },
-      "lastUpdated": "2026-12-26T12:00:35.858Z",
+      "lastUpdated": "2026-12-27T06:37:51.604Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -2471,6 +2471,88 @@ const dashboardData = {
       }
     },
     {
+      "id": "56336898",
+      "name": "Joe",
+      "batting": {
+        "runs": 0,
+        "innings": 1,
+        "average": 0,
+        "strikeRate": 0,
+        "highestScore": "0",
+        "thirties": 0,
+        "fifties": 0,
+        "hundreds": 0,
+        "fours": 0,
+        "sixes": 0,
+        "notOuts": 0,
+        "matches": 1
+      },
+      "bowling": {
+        "wickets": 4,
+        "overs": 3,
+        "economy": 7.67,
+        "average": 5.75,
+        "bestBowling": "4/23",
+        "maidens": 0,
+        "runs": 23,
+        "dotBalls": 9,
+        "wides": 0,
+        "noBalls": 1,
+        "threeWickets": 1,
+        "fiveWickets": 0,
+        "matches": 1
+      },
+      "fielding": {
+        "catches": 2,
+        "stumpings": 0,
+        "runOuts": 0,
+        "caughtBehind": 0,
+        "matches": 1
+      },
+      "lastUpdated": "2026-12-27T06:37:51.570Z",
+      "formats": {
+        "box": {},
+        "tennis": {
+          "batting": {
+            "runs": 0,
+            "innings": 1,
+            "average": 0,
+            "strikeRate": 0,
+            "highestScore": "0",
+            "thirties": 0,
+            "fifties": 0,
+            "hundreds": 0,
+            "fours": 0,
+            "sixes": 0,
+            "notOuts": 0,
+            "matches": 1
+          },
+          "bowling": {
+            "wickets": 4,
+            "overs": 3,
+            "economy": 7.67,
+            "average": 5.75,
+            "bestBowling": "4/23",
+            "maidens": 0,
+            "runs": 23,
+            "dotBalls": 9,
+            "wides": 0,
+            "noBalls": 1,
+            "threeWickets": 1,
+            "fiveWickets": 0,
+            "matches": 1
+          },
+          "fielding": {
+            "catches": 2,
+            "stumpings": 0,
+            "runOuts": 0,
+            "caughtBehind": 0,
+            "matches": 1
+          }
+        }
+      }
+    },
+    {
       "id": "52294741",
       "name": "Kabilan",
       "batting": {
@@ -2509,7 +2591,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 4
       },
-      "lastUpdated": "2026-12-26T12:00:36.999Z",
+      "lastUpdated": "2026-12-27T06:37:53.057Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -2591,7 +2673,7 @@ const dashboardData = {
         "caughtBehind": 1,
         "matches": 2
       },
-      "lastUpdated": "2026-12-26T12:00:37.014Z",
+      "lastUpdated": "2026-12-27T06:37:53.089Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -2673,7 +2755,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 26
       },
-      "lastUpdated": "2026-12-26T12:00:35.855Z",
+      "lastUpdated": "2026-12-27T06:37:51.617Z",
       "formats": {
         "box": {
           "batting": {
@@ -2792,7 +2874,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 2
       },
-      "lastUpdated": "2026-12-26T12:00:37.008Z",
+      "lastUpdated": "2026-12-27T06:37:53.130Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -2839,10 +2921,10 @@ const dashboardData = {
       "id": "3224824",
       "name": "Kumaresan TKM",
       "batting": {
-        "runs": 286,
-        "innings": 48,
-        "average": 6.81,
-        "strikeRate": 87.73,
+        "runs": 290,
+        "innings": 50,
+        "average": 6.59,
+        "strikeRate": 86.83,
         "highestScore": "27",
         "thirties": 0,
         "fifties": 0,
@@ -2850,7 +2932,7 @@ const dashboardData = {
         "fours": 24,
         "sixes": 9,
         "notOuts": 6,
-        "matches": 60
+        "matches": 62
       },
       "bowling": {
         "wickets": 3,
@@ -2865,24 +2947,24 @@ const dashboardData = {
         "noBalls": 1,
         "threeWickets": 0,
         "fiveWickets": 0,
-        "matches": 60
+        "matches": 62
       },
       "fielding": {
         "catches": 24,
         "stumpings": 2,
         "runOuts": 5,
         "caughtBehind": 0,
-        "matches": 60
+        "matches": 62
       },
-      "lastUpdated": "2026-12-26T12:00:35.927Z",
+      "lastUpdated": "2026-12-27T06:37:51.639Z",
       "formats": {
         "box": {},
         "tennis": {
           "batting": {
-            "runs": 286,
-            "innings": 48,
-            "average": 6.81,
-            "strikeRate": 87.73,
+            "runs": 290,
+            "innings": 50,
+            "average": 6.59,
+            "strikeRate": 86.83,
             "highestScore": "27",
             "thirties": 0,
             "fifties": 0,
@@ -2890,7 +2972,7 @@ const dashboardData = {
             "fours": 24,
             "sixes": 9,
             "notOuts": 6,
-            "matches": 60
+            "matches": 62
           },
           "bowling": {
             "wickets": 3,
@@ -2905,14 +2987,14 @@ const dashboardData = {
             "noBalls": 1,
             "threeWickets": 0,
             "fiveWickets": 0,
-            "matches": 60
+            "matches": 62
           },
           "fielding": {
             "catches": 24,
             "stumpings": 2,
             "runOuts": 5,
             "caughtBehind": 0,
-            "matches": 60
+            "matches": 62
           }
         }
       }
@@ -2956,7 +3038,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 4
       },
-      "lastUpdated": "2026-12-26T12:00:35.874Z",
+      "lastUpdated": "2026-12-27T06:37:51.743Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -3038,7 +3120,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 8
       },
-      "lastUpdated": "2026-12-26T12:00:35.953Z",
+      "lastUpdated": "2026-12-27T06:37:51.694Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -3085,18 +3167,18 @@ const dashboardData = {
       "id": "31974223",
       "name": "Manoj Jeganath",
       "batting": {
-        "runs": 6110,
-        "innings": 356,
-        "average": 25.56,
-        "strikeRate": 167.53,
+        "runs": 6133,
+        "innings": 358,
+        "average": 25.45,
+        "strikeRate": 167.11,
         "highestScore": "73",
         "thirties": 55,
         "fifties": 16,
         "hundreds": 0,
-        "fours": 313,
-        "sixes": 540,
+        "fours": 314,
+        "sixes": 541,
         "notOuts": 117,
-        "matches": 378
+        "matches": 380
       },
       "bowling": {
         "wickets": 132,
@@ -3111,16 +3193,16 @@ const dashboardData = {
         "noBalls": 45,
         "threeWickets": 9,
         "fiveWickets": 0,
-        "matches": 378
+        "matches": 380
       },
       "fielding": {
-        "catches": 98,
+        "catches": 99,
         "stumpings": 7,
         "runOuts": 25,
         "caughtBehind": 31,
-        "matches": 378
+        "matches": 380
       },
-      "lastUpdated": "2026-12-26T12:00:36.011Z",
+      "lastUpdated": "2026-12-27T06:37:51.763Z",
       "formats": {
         "box": {
           "batting": {
@@ -3162,18 +3244,18 @@ const dashboardData = {
         },
         "tennis": {
           "batting": {
-            "runs": 680,
-            "innings": 37,
-            "average": 26.15,
-            "strikeRate": 144.68,
+            "runs": 703,
+            "innings": 39,
+            "average": 25.11,
+            "strikeRate": 142.6,
             "highestScore": "43",
             "thirties": 11,
             "fifties": 0,
             "hundreds": 0,
-            "fours": 50,
-            "sixes": 36,
+            "fours": 51,
+            "sixes": 37,
             "notOuts": 11,
-            "matches": 39
+            "matches": 41
           },
           "bowling": {
             "wickets": 6,
@@ -3188,14 +3270,14 @@ const dashboardData = {
             "noBalls": 3,
             "threeWickets": 0,
             "fiveWickets": 0,
-            "matches": 39
+            "matches": 41
           },
           "fielding": {
-            "catches": 11,
+            "catches": 12,
             "stumpings": 0,
             "runOuts": 3,
             "caughtBehind": 12,
-            "matches": 39
+            "matches": 41
           }
         }
       }
@@ -3239,7 +3321,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 7
       },
-      "lastUpdated": "2026-12-26T12:00:37.074Z",
+      "lastUpdated": "2026-12-27T06:37:53.106Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -3321,7 +3403,7 @@ const dashboardData = {
         "caughtBehind": 14,
         "matches": 284
       },
-      "lastUpdated": "2026-12-26T12:00:36.004Z",
+      "lastUpdated": "2026-12-27T06:37:52.474Z",
       "formats": {
         "box": {
           "batting": {
@@ -3440,7 +3522,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 0
       },
-      "lastUpdated": "2026-12-26T12:00:35.981Z"
+      "lastUpdated": "2026-12-27T06:37:51.792Z"
     },
     {
       "id": "43184469",
@@ -3481,7 +3563,7 @@ const dashboardData = {
         "caughtBehind": 1,
         "matches": 7
       },
-      "lastUpdated": "2026-12-26T12:00:37.066Z",
+      "lastUpdated": "2026-12-27T06:37:53.112Z",
       "formats": {
         "box": {
           "batting": {
@@ -3563,7 +3645,7 @@ const dashboardData = {
         "caughtBehind": 2,
         "matches": 6
       },
-      "lastUpdated": "2026-12-26T12:00:36.013Z",
+      "lastUpdated": "2026-12-27T06:37:51.891Z",
       "formats": {
         "box": {
           "batting": {
@@ -3682,7 +3764,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 1
       },
-      "lastUpdated": "2026-12-26T12:00:36.057Z",
+      "lastUpdated": "2026-12-27T06:37:51.833Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -3729,10 +3811,10 @@ const dashboardData = {
       "id": "41473990",
       "name": "Muthuraj anna",
       "batting": {
-        "runs": 2318,
-        "innings": 274,
-        "average": 12.26,
-        "strikeRate": 119.12,
+        "runs": 2326,
+        "innings": 276,
+        "average": 12.18,
+        "strikeRate": 118.55,
         "highestScore": "51*",
         "thirties": 12,
         "fifties": 1,
@@ -3740,31 +3822,31 @@ const dashboardData = {
         "fours": 112,
         "sixes": 170,
         "notOuts": 85,
-        "matches": 319
+        "matches": 321
       },
       "bowling": {
-        "wickets": 112,
-        "overs": 237.2,
-        "economy": 8.81,
-        "average": 18.67,
+        "wickets": 114,
+        "overs": 241.2,
+        "economy": 8.79,
+        "average": 18.61,
         "bestBowling": "5/6",
         "maidens": 3,
-        "runs": 2091,
-        "dotBalls": 623,
-        "wides": 142,
-        "noBalls": 18,
+        "runs": 2122,
+        "dotBalls": 633,
+        "wides": 144,
+        "noBalls": 19,
         "threeWickets": 4,
         "fiveWickets": 1,
-        "matches": 319
+        "matches": 321
       },
       "fielding": {
         "catches": 68,
         "stumpings": 3,
         "runOuts": 24,
-        "caughtBehind": 35,
-        "matches": 319
+        "caughtBehind": 36,
+        "matches": 321
       },
-      "lastUpdated": "2026-12-26T12:00:36.113Z",
+      "lastUpdated": "2026-12-27T06:37:51.923Z",
       "formats": {
         "box": {
           "batting": {
@@ -3806,10 +3888,10 @@ const dashboardData = {
         },
         "tennis": {
           "batting": {
-            "runs": 575,
-            "innings": 70,
-            "average": 12.23,
-            "strikeRate": 109.32,
+            "runs": 583,
+            "innings": 72,
+            "average": 11.9,
+            "strikeRate": 107.56,
             "highestScore": "51*",
             "thirties": 2,
             "fifties": 1,
@@ -3817,29 +3899,29 @@ const dashboardData = {
             "fours": 40,
             "sixes": 21,
             "notOuts": 23,
-            "matches": 78
+            "matches": 80
           },
           "bowling": {
-            "wickets": 52,
-            "overs": 107.3,
-            "economy": 6.98,
-            "average": 14.42,
+            "wickets": 54,
+            "overs": 111.3,
+            "economy": 7,
+            "average": 14.46,
             "bestBowling": "5/6",
             "maidens": 1,
-            "runs": 750,
-            "dotBalls": 312,
-            "wides": 42,
-            "noBalls": 3,
+            "runs": 781,
+            "dotBalls": 322,
+            "wides": 44,
+            "noBalls": 4,
             "threeWickets": 2,
             "fiveWickets": 1,
-            "matches": 78
+            "matches": 80
           },
           "fielding": {
             "catches": 17,
             "stumpings": 0,
             "runOuts": 2,
-            "caughtBehind": 26,
-            "matches": 78
+            "caughtBehind": 27,
+            "matches": 80
           }
         }
       }
@@ -3848,10 +3930,10 @@ const dashboardData = {
       "id": "50511639",
       "name": "Nagaraj Ips4186",
       "batting": {
-        "runs": 185,
-        "innings": 47,
-        "average": 5.61,
-        "strikeRate": 51.39,
+        "runs": 188,
+        "innings": 49,
+        "average": 5.37,
+        "strikeRate": 51.37,
         "highestScore": "13",
         "thirties": 0,
         "fifties": 0,
@@ -3859,39 +3941,39 @@ const dashboardData = {
         "fours": 10,
         "sixes": 1,
         "notOuts": 14,
-        "matches": 55
+        "matches": 57
       },
       "bowling": {
         "wickets": 1,
-        "overs": 0.4,
-        "economy": 18,
-        "average": 12,
+        "overs": 1.4,
+        "economy": 16.8,
+        "average": 28,
         "bestBowling": "1/6",
         "maidens": 0,
-        "runs": 12,
-        "dotBalls": 1,
+        "runs": 28,
+        "dotBalls": 2,
         "wides": 1,
         "noBalls": 0,
         "threeWickets": 0,
         "fiveWickets": 0,
-        "matches": 55
+        "matches": 57
       },
       "fielding": {
-        "catches": 5,
+        "catches": 6,
         "stumpings": 0,
         "runOuts": 2,
         "caughtBehind": 0,
-        "matches": 55
+        "matches": 57
       },
-      "lastUpdated": "2026-12-26T12:00:36.082Z",
+      "lastUpdated": "2026-12-27T06:37:51.900Z",
       "formats": {
         "box": {},
         "tennis": {
           "batting": {
-            "runs": 185,
-            "innings": 47,
-            "average": 5.61,
-            "strikeRate": 51.39,
+            "runs": 188,
+            "innings": 49,
+            "average": 5.37,
+            "strikeRate": 51.37,
             "highestScore": "13",
             "thirties": 0,
             "fifties": 0,
@@ -3899,29 +3981,29 @@ const dashboardData = {
             "fours": 10,
             "sixes": 1,
             "notOuts": 14,
-            "matches": 55
+            "matches": 57
           },
           "bowling": {
             "wickets": 1,
-            "overs": 0.4,
-            "economy": 18,
-            "average": 12,
+            "overs": 1.4,
+            "economy": 16.8,
+            "average": 28,
             "bestBowling": "1/6",
             "maidens": 0,
-            "runs": 12,
-            "dotBalls": 1,
+            "runs": 28,
+            "dotBalls": 2,
             "wides": 1,
             "noBalls": 0,
             "threeWickets": 0,
             "fiveWickets": 0,
-            "matches": 55
+            "matches": 57
           },
           "fielding": {
-            "catches": 5,
+            "catches": 6,
             "stumpings": 0,
             "runOuts": 2,
             "caughtBehind": 0,
-            "matches": 55
+            "matches": 57
           }
         }
       }
@@ -3965,7 +4047,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 10
       },
-      "lastUpdated": "2026-12-26T12:00:37.068Z",
+      "lastUpdated": "2026-12-27T06:37:53.178Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -4047,7 +4129,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 13
       },
-      "lastUpdated": "2026-12-26T12:00:36.150Z",
+      "lastUpdated": "2026-12-27T06:37:51.982Z",
       "formats": {
         "box": {
           "batting": {
@@ -4166,7 +4248,7 @@ const dashboardData = {
         "caughtBehind": 2,
         "matches": 68
       },
-      "lastUpdated": "2026-12-26T12:00:36.162Z",
+      "lastUpdated": "2026-12-27T06:37:51.986Z",
       "formats": {
         "box": {
           "batting": {
@@ -4285,7 +4367,7 @@ const dashboardData = {
         "caughtBehind": 1,
         "matches": 15
       },
-      "lastUpdated": "2026-12-26T12:00:37.079Z",
+      "lastUpdated": "2026-12-27T06:37:53.169Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -4367,7 +4449,7 @@ const dashboardData = {
         "caughtBehind": 1,
         "matches": 213
       },
-      "lastUpdated": "2026-12-26T12:00:36.199Z",
+      "lastUpdated": "2026-12-27T06:37:52.018Z",
       "formats": {
         "box": {
           "batting": {
@@ -4486,7 +4568,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 2
       },
-      "lastUpdated": "2026-12-26T12:00:36.170Z",
+      "lastUpdated": "2026-12-27T06:37:52.061Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -4568,7 +4650,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 38
       },
-      "lastUpdated": "2026-12-26T12:00:36.209Z",
+      "lastUpdated": "2026-12-27T06:37:52.047Z",
       "formats": {
         "box": {
           "batting": {
@@ -4687,7 +4769,7 @@ const dashboardData = {
         "caughtBehind": 2,
         "matches": 16
       },
-      "lastUpdated": "2026-12-26T12:00:36.228Z",
+      "lastUpdated": "2026-12-27T06:37:52.073Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -4769,7 +4851,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 8
       },
-      "lastUpdated": "2026-12-26T12:00:37.128Z",
+      "lastUpdated": "2026-12-27T06:37:53.193Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -4816,42 +4898,42 @@ const dashboardData = {
       "id": "3179681",
       "name": "Prasanth",
       "batting": {
-        "runs": 3072,
-        "innings": 318,
-        "average": 18.18,
-        "strikeRate": 110.46,
+        "runs": 3084,
+        "innings": 320,
+        "average": 18.14,
+        "strikeRate": 110.34,
         "highestScore": "41",
         "thirties": 14,
         "fifties": 0,
         "hundreds": 0,
-        "fours": 199,
+        "fours": 200,
         "sixes": 151,
-        "notOuts": 149,
-        "matches": 397
+        "notOuts": 150,
+        "matches": 399
       },
       "bowling": {
-        "wickets": 248,
-        "overs": 698.5,
-        "economy": 7.77,
-        "average": 21.88,
+        "wickets": 252,
+        "overs": 704.5,
+        "economy": 7.75,
+        "average": 21.68,
         "bestBowling": "5/8",
         "maidens": 9,
-        "runs": 5427,
-        "dotBalls": 1862,
-        "wides": 528,
+        "runs": 5463,
+        "dotBalls": 1881,
+        "wides": 535,
         "noBalls": 142,
         "threeWickets": 14,
         "fiveWickets": 1,
-        "matches": 397
+        "matches": 399
       },
       "fielding": {
-        "catches": 144,
+        "catches": 145,
         "stumpings": 1,
         "runOuts": 36,
         "caughtBehind": 1,
-        "matches": 397
+        "matches": 399
       },
-      "lastUpdated": "2026-12-26T12:00:36.326Z",
+      "lastUpdated": "2026-12-27T06:37:52.184Z",
       "formats": {
         "box": {
           "batting": {
@@ -4893,40 +4975,40 @@ const dashboardData = {
         },
         "tennis": {
           "batting": {
-            "runs": 578,
-            "innings": 77,
+            "runs": 590,
+            "innings": 79,
             "average": 12.04,
-            "strikeRate": 87.58,
+            "strikeRate": 87.54,
             "highestScore": "37",
             "thirties": 2,
             "fifties": 0,
             "hundreds": 0,
-            "fours": 47,
+            "fours": 48,
             "sixes": 9,
-            "notOuts": 29,
-            "matches": 92
+            "notOuts": 30,
+            "matches": 94
           },
           "bowling": {
-            "wickets": 32,
-            "overs": 99.5,
-            "economy": 8.1,
-            "average": 25.28,
+            "wickets": 36,
+            "overs": 105.5,
+            "economy": 7.98,
+            "average": 23.47,
             "bestBowling": "3/20",
             "maidens": 0,
-            "runs": 809,
-            "dotBalls": 289,
-            "wides": 115,
+            "runs": 845,
+            "dotBalls": 308,
+            "wides": 122,
             "noBalls": 21,
             "threeWickets": 4,
             "fiveWickets": 0,
-            "matches": 92
+            "matches": 94
           },
           "fielding": {
-            "catches": 36,
+            "catches": 37,
             "stumpings": 0,
             "runOuts": 10,
             "caughtBehind": 1,
-            "matches": 92
+            "matches": 94
           }
         }
       }
@@ -4935,10 +5017,10 @@ const dashboardData = {
       "id": "3224203",
       "name": "Praveen J",
       "batting": {
-        "runs": 425,
-        "innings": 62,
-        "average": 12.5,
-        "strikeRate": 77.55,
+        "runs": 427,
+        "innings": 63,
+        "average": 12.2,
+        "strikeRate": 77.36,
         "highestScore": "39*",
         "thirties": 1,
         "fifties": 0,
@@ -4946,31 +5028,31 @@ const dashboardData = {
         "fours": 36,
         "sixes": 7,
         "notOuts": 28,
-        "matches": 84
+        "matches": 86
       },
       "bowling": {
-        "wickets": 94,
-        "overs": 175.3,
-        "economy": 7.48,
-        "average": 13.97,
+        "wickets": 97,
+        "overs": 180.5,
+        "economy": 7.45,
+        "average": 13.9,
         "bestBowling": "5/8",
         "maidens": 3,
-        "runs": 1313,
-        "dotBalls": 499,
-        "wides": 73,
-        "noBalls": 28,
+        "runs": 1348,
+        "dotBalls": 517,
+        "wides": 75,
+        "noBalls": 29,
         "threeWickets": 11,
         "fiveWickets": 1,
-        "matches": 84
+        "matches": 86
       },
       "fielding": {
         "catches": 30,
         "stumpings": 0,
         "runOuts": 7,
         "caughtBehind": 2,
-        "matches": 84
+        "matches": 86
       },
-      "lastUpdated": "2026-12-26T12:00:36.279Z",
+      "lastUpdated": "2026-12-27T06:37:52.152Z",
       "formats": {
         "box": {
           "batting": {
@@ -5012,10 +5094,10 @@ const dashboardData = {
         },
         "tennis": {
           "batting": {
-            "runs": 348,
-            "innings": 48,
-            "average": 11.23,
-            "strikeRate": 84.47,
+            "runs": 350,
+            "innings": 49,
+            "average": 10.94,
+            "strikeRate": 84.13,
             "highestScore": "39*",
             "thirties": 1,
             "fifties": 0,
@@ -5023,29 +5105,29 @@ const dashboardData = {
             "fours": 33,
             "sixes": 6,
             "notOuts": 17,
-            "matches": 66
+            "matches": 68
           },
           "bowling": {
-            "wickets": 86,
-            "overs": 158,
-            "economy": 6.88,
-            "average": 12.64,
+            "wickets": 89,
+            "overs": 163.2,
+            "economy": 6.87,
+            "average": 12.61,
             "bestBowling": "5/8",
             "maidens": 3,
-            "runs": 1087,
-            "dotBalls": 459,
-            "wides": 64,
-            "noBalls": 18,
+            "runs": 1122,
+            "dotBalls": 477,
+            "wides": 66,
+            "noBalls": 19,
             "threeWickets": 10,
             "fiveWickets": 1,
-            "matches": 66
+            "matches": 68
           },
           "fielding": {
             "catches": 28,
             "stumpings": 0,
             "runOuts": 6,
             "caughtBehind": 1,
-            "matches": 66
+            "matches": 68
           }
         }
       }
@@ -5054,42 +5136,42 @@ const dashboardData = {
       "id": "49792919",
       "name": "Prithivi Raj",
       "batting": {
-        "runs": 2048,
-        "innings": 177,
-        "average": 17.5,
-        "strikeRate": 120.54,
+        "runs": 2065,
+        "innings": 179,
+        "average": 17.35,
+        "strikeRate": 119.99,
         "highestScore": "59*",
         "thirties": 12,
         "fifties": 5,
         "hundreds": 0,
-        "fours": 141,
+        "fours": 143,
         "sixes": 127,
         "notOuts": 60,
-        "matches": 224
+        "matches": 226
       },
       "bowling": {
-        "wickets": 121,
-        "overs": 328,
-        "economy": 8.94,
-        "average": 24.22,
+        "wickets": 123,
+        "overs": 330,
+        "economy": 8.93,
+        "average": 23.96,
         "bestBowling": "4/6",
         "maidens": 10,
-        "runs": 2931,
-        "dotBalls": 864,
+        "runs": 2947,
+        "dotBalls": 867,
         "wides": 320,
-        "noBalls": 15,
+        "noBalls": 16,
         "threeWickets": 7,
         "fiveWickets": 0,
-        "matches": 224
+        "matches": 226
       },
       "fielding": {
-        "catches": 32,
+        "catches": 33,
         "stumpings": 3,
         "runOuts": 21,
         "caughtBehind": 5,
-        "matches": 224
+        "matches": 226
       },
-      "lastUpdated": "2026-12-26T12:00:36.411Z",
+      "lastUpdated": "2026-12-27T06:37:52.188Z",
       "formats": {
         "box": {
           "batting": {
@@ -5131,40 +5213,40 @@ const dashboardData = {
         },
         "tennis": {
           "batting": {
-            "runs": 721,
-            "innings": 53,
-            "average": 18.97,
-            "strikeRate": 119.77,
+            "runs": 738,
+            "innings": 55,
+            "average": 18.45,
+            "strikeRate": 118.27,
             "highestScore": "59*",
             "thirties": 5,
             "fifties": 4,
             "hundreds": 0,
-            "fours": 63,
+            "fours": 65,
             "sixes": 33,
             "notOuts": 15,
-            "matches": 70
+            "matches": 72
           },
           "bowling": {
-            "wickets": 63,
-            "overs": 142.2,
-            "economy": 6.44,
-            "average": 14.54,
+            "wickets": 65,
+            "overs": 144.2,
+            "economy": 6.46,
+            "average": 14.34,
             "bestBowling": "4/6",
             "maidens": 6,
-            "runs": 916,
-            "dotBalls": 432,
+            "runs": 932,
+            "dotBalls": 435,
             "wides": 93,
-            "noBalls": 9,
+            "noBalls": 10,
             "threeWickets": 7,
             "fiveWickets": 0,
-            "matches": 70
+            "matches": 72
           },
           "fielding": {
-            "catches": 17,
+            "catches": 18,
             "stumpings": 0,
             "runOuts": 3,
             "caughtBehind": 0,
-            "matches": 70
+            "matches": 72
           }
         }
       }
@@ -5173,42 +5255,42 @@ const dashboardData = {
       "id": "53368586",
       "name": "Puzghal",
       "batting": {
-        "runs": 103,
-        "innings": 17,
-        "average": 9.36,
-        "strikeRate": 78.03,
+        "runs": 116,
+        "innings": 19,
+        "average": 9.67,
+        "strikeRate": 80.56,
         "highestScore": "51*",
         "thirties": 0,
         "fifties": 1,
         "hundreds": 0,
         "fours": 6,
-        "sixes": 6,
-        "notOuts": 6,
-        "matches": 28
+        "sixes": 8,
+        "notOuts": 7,
+        "matches": 30
       },
       "bowling": {
-        "wickets": 13,
-        "overs": 20.1,
-        "economy": 9.12,
-        "average": 14.15,
+        "wickets": 15,
+        "overs": 21.1,
+        "economy": 9.02,
+        "average": 12.73,
         "bestBowling": "2/6",
         "maidens": 0,
-        "runs": 184,
-        "dotBalls": 61,
-        "wides": 32,
+        "runs": 191,
+        "dotBalls": 65,
+        "wides": 37,
         "noBalls": 4,
         "threeWickets": 0,
         "fiveWickets": 0,
-        "matches": 28
+        "matches": 30
       },
       "fielding": {
-        "catches": 8,
+        "catches": 9,
         "stumpings": 0,
         "runOuts": 0,
         "caughtBehind": 0,
-        "matches": 28
+        "matches": 30
       },
-      "lastUpdated": "2026-12-26T12:00:36.343Z",
+      "lastUpdated": "2026-12-27T06:37:52.224Z",
       "formats": {
         "box": {
           "batting": {
@@ -5250,40 +5332,40 @@ const dashboardData = {
         },
         "tennis": {
           "batting": {
-            "runs": 94,
-            "innings": 13,
-            "average": 9.4,
-            "strikeRate": 82.46,
+            "runs": 107,
+            "innings": 15,
+            "average": 9.73,
+            "strikeRate": 84.92,
             "highestScore": "51*",
             "thirties": 0,
             "fifties": 1,
             "hundreds": 0,
             "fours": 5,
-            "sixes": 6,
-            "notOuts": 3,
-            "matches": 22
+            "sixes": 8,
+            "notOuts": 4,
+            "matches": 24
           },
           "bowling": {
-            "wickets": 10,
-            "overs": 11.1,
-            "economy": 8.15,
-            "average": 9.1,
+            "wickets": 12,
+            "overs": 12.1,
+            "economy": 8.05,
+            "average": 8.17,
             "bestBowling": "2/6",
             "maidens": 0,
-            "runs": 91,
-            "dotBalls": 38,
-            "wides": 27,
+            "runs": 98,
+            "dotBalls": 42,
+            "wides": 32,
             "noBalls": 4,
             "threeWickets": 0,
             "fiveWickets": 0,
-            "matches": 22
+            "matches": 24
           },
           "fielding": {
-            "catches": 8,
+            "catches": 9,
             "stumpings": 0,
             "runOuts": 0,
             "caughtBehind": 0,
-            "matches": 22
+            "matches": 24
           }
         }
       }
@@ -5327,7 +5409,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 26
       },
-      "lastUpdated": "2026-12-26T12:00:36.338Z",
+      "lastUpdated": "2026-12-27T06:37:52.304Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -5409,7 +5491,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 29
       },
-      "lastUpdated": "2026-12-26T12:00:36.390Z",
+      "lastUpdated": "2026-12-27T06:37:52.355Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -5491,7 +5573,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 9
       },
-      "lastUpdated": "2026-12-26T12:00:37.148Z",
+      "lastUpdated": "2026-12-27T06:37:53.201Z",
       "formats": {
         "box": {
           "batting": {
@@ -5610,7 +5692,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 8
       },
-      "lastUpdated": "2026-12-26T12:00:36.432Z",
+      "lastUpdated": "2026-12-27T06:37:52.285Z",
       "formats": {
         "box": {
           "batting": {
@@ -5694,10 +5776,10 @@ const dashboardData = {
       "id": "44877085",
       "name": "Ram Tkm Camera",
       "batting": {
-        "runs": 1961,
-        "innings": 225,
-        "average": 14.97,
-        "strikeRate": 116.52,
+        "runs": 1964,
+        "innings": 227,
+        "average": 14.77,
+        "strikeRate": 116.35,
         "highestScore": "50",
         "thirties": 7,
         "fifties": 1,
@@ -5705,7 +5787,7 @@ const dashboardData = {
         "fours": 123,
         "sixes": 112,
         "notOuts": 94,
-        "matches": 298
+        "matches": 300
       },
       "bowling": {
         "wickets": 119,
@@ -5720,16 +5802,16 @@ const dashboardData = {
         "noBalls": 23,
         "threeWickets": 2,
         "fiveWickets": 0,
-        "matches": 298
+        "matches": 300
       },
       "fielding": {
         "catches": 100,
         "stumpings": 0,
         "runOuts": 28,
         "caughtBehind": 7,
-        "matches": 298
+        "matches": 300
       },
-      "lastUpdated": "2026-12-26T12:00:36.437Z",
+      "lastUpdated": "2026-12-27T06:37:52.406Z",
       "formats": {
         "box": {
           "batting": {
@@ -5771,10 +5853,10 @@ const dashboardData = {
         },
         "tennis": {
           "batting": {
-            "runs": 605,
-            "innings": 62,
-            "average": 14.07,
-            "strikeRate": 111.01,
+            "runs": 608,
+            "innings": 64,
+            "average": 13.51,
+            "strikeRate": 110.55,
             "highestScore": "45*",
             "thirties": 3,
             "fifties": 0,
@@ -5782,7 +5864,7 @@ const dashboardData = {
             "fours": 65,
             "sixes": 12,
             "notOuts": 19,
-            "matches": 73
+            "matches": 75
           },
           "bowling": {
             "wickets": 12,
@@ -5797,14 +5879,14 @@ const dashboardData = {
             "noBalls": 2,
             "threeWickets": 0,
             "fiveWickets": 0,
-            "matches": 73
+            "matches": 75
           },
           "fielding": {
             "catches": 25,
             "stumpings": 0,
             "runOuts": 3,
             "caughtBehind": 3,
-            "matches": 73
+            "matches": 75
           }
         }
       }
@@ -5848,7 +5930,7 @@ const dashboardData = {
         "caughtBehind": 1,
         "matches": 12
       },
-      "lastUpdated": "2026-12-26T12:00:36.461Z",
+      "lastUpdated": "2026-12-27T06:37:52.383Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -5930,7 +6012,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 6
       },
-      "lastUpdated": "2026-12-26T12:00:36.504Z",
+      "lastUpdated": "2026-12-27T06:37:52.443Z",
       "formats": {
         "box": {
           "batting": {
@@ -6049,7 +6131,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 9
       },
-      "lastUpdated": "2026-12-26T12:00:36.505Z",
+      "lastUpdated": "2026-12-27T06:37:52.444Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -6131,7 +6213,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 5
       },
-      "lastUpdated": "2026-12-26T12:00:36.498Z",
+      "lastUpdated": "2026-12-27T06:37:52.478Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -6213,7 +6295,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 26
       },
-      "lastUpdated": "2026-12-26T12:00:37.153Z",
+      "lastUpdated": "2026-12-27T06:37:53.253Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -6260,18 +6342,18 @@ const dashboardData = {
       "id": "22159981",
       "name": "SANTHOSH A",
       "batting": {
-        "runs": 143,
-        "innings": 18,
-        "average": 14.3,
-        "strikeRate": 97.28,
+        "runs": 147,
+        "innings": 20,
+        "average": 13.36,
+        "strikeRate": 97.35,
         "highestScore": "26",
         "thirties": 0,
         "fifties": 0,
         "hundreds": 0,
         "fours": 11,
         "sixes": 6,
-        "notOuts": 8,
-        "matches": 26
+        "notOuts": 9,
+        "matches": 28
       },
       "bowling": {
         "wickets": 0,
@@ -6286,32 +6368,32 @@ const dashboardData = {
         "noBalls": 0,
         "threeWickets": 0,
         "fiveWickets": 0,
-        "matches": 26
+        "matches": 28
       },
       "fielding": {
         "catches": 6,
         "stumpings": 0,
-        "runOuts": 1,
+        "runOuts": 3,
         "caughtBehind": 3,
-        "matches": 26
+        "matches": 28
       },
-      "lastUpdated": "2026-12-26T12:00:36.521Z",
+      "lastUpdated": "2026-12-27T06:37:52.504Z",
       "formats": {
         "box": {},
         "tennis": {
           "batting": {
-            "runs": 143,
-            "innings": 18,
-            "average": 14.3,
-            "strikeRate": 97.28,
+            "runs": 147,
+            "innings": 20,
+            "average": 13.36,
+            "strikeRate": 97.35,
             "highestScore": "26",
             "thirties": 0,
             "fifties": 0,
             "hundreds": 0,
             "fours": 11,
             "sixes": 6,
-            "notOuts": 8,
-            "matches": 26
+            "notOuts": 9,
+            "matches": 28
           },
           "bowling": {
             "wickets": 0,
@@ -6326,14 +6408,14 @@ const dashboardData = {
             "noBalls": 0,
             "threeWickets": 0,
             "fiveWickets": 0,
-            "matches": 26
+            "matches": 28
           },
           "fielding": {
             "catches": 6,
             "stumpings": 0,
-            "runOuts": 1,
+            "runOuts": 3,
             "caughtBehind": 3,
-            "matches": 26
+            "matches": 28
           }
         }
       }
@@ -6342,10 +6424,10 @@ const dashboardData = {
       "id": "50519348",
       "name": "Saran 007",
       "batting": {
-        "runs": 234,
-        "innings": 40,
-        "average": 6.88,
-        "strikeRate": 82.39,
+        "runs": 238,
+        "innings": 41,
+        "average": 6.8,
+        "strikeRate": 82.35,
         "highestScore": "22",
         "thirties": 0,
         "fifties": 0,
@@ -6353,39 +6435,39 @@ const dashboardData = {
         "fours": 22,
         "sixes": 4,
         "notOuts": 6,
-        "matches": 62
+        "matches": 64
       },
       "bowling": {
         "wickets": 47,
-        "overs": 123.5,
-        "economy": 6.94,
-        "average": 18.28,
+        "overs": 126.5,
+        "economy": 6.84,
+        "average": 18.47,
         "bestBowling": "4/9",
         "maidens": 1,
-        "runs": 859,
-        "dotBalls": 389,
+        "runs": 868,
+        "dotBalls": 401,
         "wides": 143,
         "noBalls": 22,
         "threeWickets": 3,
         "fiveWickets": 0,
-        "matches": 62
+        "matches": 64
       },
       "fielding": {
-        "catches": 12,
+        "catches": 14,
         "stumpings": 0,
         "runOuts": 2,
         "caughtBehind": 0,
-        "matches": 62
+        "matches": 64
       },
-      "lastUpdated": "2026-12-26T12:00:36.687Z",
+      "lastUpdated": "2026-12-27T06:37:52.507Z",
       "formats": {
         "box": {},
         "tennis": {
           "batting": {
-            "runs": 234,
-            "innings": 40,
-            "average": 6.88,
-            "strikeRate": 82.39,
+            "runs": 238,
+            "innings": 41,
+            "average": 6.8,
+            "strikeRate": 82.35,
             "highestScore": "22",
             "thirties": 0,
             "fifties": 0,
@@ -6393,29 +6475,29 @@ const dashboardData = {
             "fours": 22,
             "sixes": 4,
             "notOuts": 6,
-            "matches": 62
+            "matches": 64
           },
           "bowling": {
             "wickets": 47,
-            "overs": 123.5,
-            "economy": 6.94,
-            "average": 18.28,
+            "overs": 126.5,
+            "economy": 6.84,
+            "average": 18.47,
             "bestBowling": "4/9",
             "maidens": 1,
-            "runs": 859,
-            "dotBalls": 389,
+            "runs": 868,
+            "dotBalls": 401,
             "wides": 143,
             "noBalls": 22,
             "threeWickets": 3,
             "fiveWickets": 0,
-            "matches": 62
+            "matches": 64
           },
           "fielding": {
-            "catches": 12,
+            "catches": 14,
             "stumpings": 0,
             "runOuts": 2,
             "caughtBehind": 0,
-            "matches": 62
+            "matches": 64
           }
         }
       }
@@ -6459,7 +6541,7 @@ const dashboardData = {
         "caughtBehind": 10,
         "matches": 381
       },
-      "lastUpdated": "2026-12-26T12:00:36.615Z",
+      "lastUpdated": "2026-12-27T06:37:52.627Z",
       "formats": {
         "box": {
           "batting": {
@@ -6540,6 +6622,88 @@ const dashboardData = {
       }
     },
     {
+      "id": "3224843",
+      "name": "Sasi",
+      "batting": {
+        "runs": 127,
+        "innings": 4,
+        "average": 42.33,
+        "strikeRate": 195.38,
+        "highestScore": "69*",
+        "thirties": 1,
+        "fifties": 1,
+        "hundreds": 0,
+        "fours": 9,
+        "sixes": 10,
+        "notOuts": 1,
+        "matches": 4
+      },
+      "bowling": {
+        "wickets": 0,
+        "overs": 0,
+        "economy": 0,
+        "average": 0,
+        "bestBowling": "0/0",
+        "maidens": 0,
+        "runs": 0,
+        "dotBalls": 0,
+        "wides": 0,
+        "noBalls": 0,
+        "threeWickets": 0,
+        "fiveWickets": 0,
+        "matches": 4
+      },
+      "fielding": {
+        "catches": 1,
+        "stumpings": 1,
+        "runOuts": 1,
+        "caughtBehind": 1,
+        "matches": 4
+      },
+      "lastUpdated": "2026-12-27T06:37:52.556Z",
+      "formats": {
+        "box": {},
+        "tennis": {
+          "batting": {
+            "runs": 127,
+            "innings": 4,
+            "average": 42.33,
+            "strikeRate": 195.38,
+            "highestScore": "69*",
+            "thirties": 1,
+            "fifties": 1,
+            "hundreds": 0,
+            "fours": 9,
+            "sixes": 10,
+            "notOuts": 1,
+            "matches": 4
+          },
+          "bowling": {
+            "wickets": 0,
+            "overs": 0,
+            "economy": 0,
+            "average": 0,
+            "bestBowling": "-",
+            "maidens": 0,
+            "runs": 0,
+            "dotBalls": 0,
+            "wides": 0,
+            "noBalls": 0,
+            "threeWickets": 0,
+            "fiveWickets": 0,
+            "matches": 4
+          },
+          "fielding": {
+            "catches": 1,
+            "stumpings": 1,
+            "runOuts": 1,
+            "caughtBehind": 1,
+            "matches": 4
+          }
+        }
+      }
+    },
+    {
       "id": "51565843",
       "name": "Sathish",
       "batting": {
@@ -6578,7 +6742,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 1
       },
-      "lastUpdated": "2026-12-26T12:00:36.566Z",
+      "lastUpdated": "2026-12-27T06:37:52.697Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -6625,42 +6789,42 @@ const dashboardData = {
       "id": "52078574",
       "name": "Shanmugam",
       "batting": {
-        "runs": 661,
-        "innings": 95,
-        "average": 12.02,
-        "strikeRate": 111.66,
+        "runs": 682,
+        "innings": 96,
+        "average": 12.4,
+        "strikeRate": 111.62,
         "highestScore": "45*",
         "thirties": 4,
         "fifties": 0,
         "hundreds": 0,
-        "fours": 41,
-        "sixes": 37,
-        "notOuts": 40,
-        "matches": 157
+        "fours": 43,
+        "sixes": 38,
+        "notOuts": 41,
+        "matches": 159
       },
       "bowling": {
-        "wickets": 45,
-        "overs": 111.3,
-        "economy": 9.36,
-        "average": 23.2,
+        "wickets": 46,
+        "overs": 117.3,
+        "economy": 9.18,
+        "average": 23.46,
         "bestBowling": "4/13",
         "maidens": 1,
-        "runs": 1044,
-        "dotBalls": 293,
-        "wides": 120,
-        "noBalls": 10,
+        "runs": 1079,
+        "dotBalls": 315,
+        "wides": 128,
+        "noBalls": 11,
         "threeWickets": 3,
         "fiveWickets": 0,
-        "matches": 157
+        "matches": 159
       },
       "fielding": {
         "catches": 56,
         "stumpings": 1,
         "runOuts": 13,
         "caughtBehind": 1,
-        "matches": 157
+        "matches": 159
       },
-      "lastUpdated": "2026-12-26T12:00:36.606Z",
+      "lastUpdated": "2026-12-27T06:37:52.588Z",
       "formats": {
         "box": {
           "batting": {
@@ -6702,40 +6866,40 @@ const dashboardData = {
         },
         "tennis": {
           "batting": {
-            "runs": 79,
-            "innings": 16,
-            "average": 7.18,
-            "strikeRate": 74.53,
-            "highestScore": "14",
+            "runs": 100,
+            "innings": 17,
+            "average": 9.09,
+            "strikeRate": 80,
+            "highestScore": "21*",
             "thirties": 0,
             "fifties": 0,
             "hundreds": 0,
-            "fours": 2,
-            "sixes": 3,
-            "notOuts": 5,
-            "matches": 31
+            "fours": 4,
+            "sixes": 4,
+            "notOuts": 6,
+            "matches": 33
           },
           "bowling": {
-            "wickets": 26,
-            "overs": 47,
-            "economy": 6.72,
-            "average": 12.15,
+            "wickets": 27,
+            "overs": 53,
+            "economy": 6.62,
+            "average": 13,
             "bestBowling": "4/13",
             "maidens": 0,
-            "runs": 316,
-            "dotBalls": 155,
-            "wides": 68,
-            "noBalls": 5,
+            "runs": 351,
+            "dotBalls": 177,
+            "wides": 76,
+            "noBalls": 6,
             "threeWickets": 3,
             "fiveWickets": 0,
-            "matches": 31
+            "matches": 33
           },
           "fielding": {
             "catches": 11,
             "stumpings": 0,
             "runOuts": 0,
             "caughtBehind": 0,
-            "matches": 31
+            "matches": 33
           }
         }
       }
@@ -6779,7 +6943,7 @@ const dashboardData = {
         "caughtBehind": 1,
         "matches": 81
       },
-      "lastUpdated": "2026-12-26T12:00:36.651Z",
+      "lastUpdated": "2026-12-27T06:37:52.628Z",
       "formats": {
         "box": {
           "batting": {
@@ -6898,7 +7062,7 @@ const dashboardData = {
         "caughtBehind": 2,
         "matches": 5
       },
-      "lastUpdated": "2026-12-26T12:00:37.141Z",
+      "lastUpdated": "2026-12-27T06:37:53.246Z",
       "formats": {
         "box": {
           "batting": {
@@ -7017,7 +7181,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 7
       },
-      "lastUpdated": "2026-12-26T12:00:36.668Z",
+      "lastUpdated": "2026-12-27T06:37:52.691Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -7099,7 +7263,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 4
       },
-      "lastUpdated": "2026-12-26T12:00:36.679Z",
+      "lastUpdated": "2026-12-27T06:37:52.696Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -7181,7 +7345,7 @@ const dashboardData = {
         "caughtBehind": 5,
         "matches": 96
       },
-      "lastUpdated": "2026-12-26T12:00:36.727Z",
+      "lastUpdated": "2026-12-27T06:37:52.711Z",
       "formats": {
         "box": {
           "batting": {
@@ -7300,7 +7464,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 23
       },
-      "lastUpdated": "2026-12-26T12:00:37.216Z",
+      "lastUpdated": "2026-12-27T06:37:53.281Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -7382,7 +7546,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 2
       },
-      "lastUpdated": "2026-12-26T12:00:36.733Z",
+      "lastUpdated": "2026-12-27T06:37:52.743Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -7429,42 +7593,42 @@ const dashboardData = {
       "id": "3224784",
       "name": "VIGNESHWARAN JEGANATH",
       "batting": {
-        "runs": 3797,
-        "innings": 271,
-        "average": 21.95,
-        "strikeRate": 147.11,
+        "runs": 3829,
+        "innings": 273,
+        "average": 22.01,
+        "strikeRate": 147.27,
         "highestScore": "59*",
         "thirties": 25,
         "fifties": 5,
         "hundreds": 0,
-        "fours": 245,
-        "sixes": 272,
-        "notOuts": 98,
-        "matches": 301
+        "fours": 247,
+        "sixes": 274,
+        "notOuts": 99,
+        "matches": 303
       },
       "bowling": {
-        "wickets": 209,
-        "overs": 498.3,
-        "economy": 8.04,
-        "average": 19.19,
+        "wickets": 212,
+        "overs": 503.3,
+        "economy": 8.05,
+        "average": 19.11,
         "bestBowling": "4/14",
         "maidens": 5,
-        "runs": 4010,
-        "dotBalls": 1192,
-        "wides": 295,
+        "runs": 4051,
+        "dotBalls": 1210,
+        "wides": 297,
         "noBalls": 67,
         "threeWickets": 11,
         "fiveWickets": 0,
-        "matches": 301
+        "matches": 303
       },
       "fielding": {
         "catches": 88,
         "stumpings": 4,
         "runOuts": 26,
         "caughtBehind": 16,
-        "matches": 301
+        "matches": 303
       },
-      "lastUpdated": "2026-12-26T12:00:36.785Z",
+      "lastUpdated": "2026-12-27T06:37:52.893Z",
       "formats": {
         "box": {
           "batting": {
@@ -7506,40 +7670,122 @@ const dashboardData = {
         },
         "tennis": {
           "batting": {
-            "runs": 654,
-            "innings": 60,
-            "average": 14.22,
-            "strikeRate": 115.75,
+            "runs": 686,
+            "innings": 62,
+            "average": 14.6,
+            "strikeRate": 117.47,
             "highestScore": "40*",
             "thirties": 2,
             "fifties": 0,
             "hundreds": 0,
-            "fours": 65,
-            "sixes": 13,
-            "notOuts": 14,
-            "matches": 66
+            "fours": 67,
+            "sixes": 15,
+            "notOuts": 15,
+            "matches": 68
           },
           "bowling": {
-            "wickets": 46,
-            "overs": 103,
-            "economy": 7,
-            "average": 15.67,
+            "wickets": 49,
+            "overs": 108,
+            "economy": 7.06,
+            "average": 15.55,
             "bestBowling": "4/14",
             "maidens": 3,
-            "runs": 721,
-            "dotBalls": 289,
-            "wides": 63,
+            "runs": 762,
+            "dotBalls": 307,
+            "wides": 65,
             "noBalls": 7,
             "threeWickets": 4,
             "fiveWickets": 0,
-            "matches": 66
+            "matches": 68
           },
           "fielding": {
             "catches": 19,
             "stumpings": 1,
             "runOuts": 3,
             "caughtBehind": 13,
-            "matches": 66
+            "matches": 68
+          }
+        }
+      }
+    },
+    {
+      "id": "53476447",
+      "name": "Vijay",
+      "batting": {
+        "runs": 54,
+        "innings": 7,
+        "average": 13.5,
+        "strikeRate": 83.08,
+        "highestScore": "29*",
+        "thirties": 0,
+        "fifties": 0,
+        "hundreds": 0,
+        "fours": 0,
+        "sixes": 4,
+        "notOuts": 3,
+        "matches": 10
+      },
+      "bowling": {
+        "wickets": 13,
+        "overs": 14.1,
+        "economy": 5.44,
+        "average": 5.92,
+        "bestBowling": "3/4",
+        "maidens": 0,
+        "runs": 77,
+        "dotBalls": 56,
+        "wides": 22,
+        "noBalls": 1,
+        "threeWickets": 1,
+        "fiveWickets": 0,
+        "matches": 10
+      },
+      "fielding": {
+        "catches": 4,
+        "stumpings": 0,
+        "runOuts": 0,
+        "caughtBehind": 0,
+        "matches": 10
+      },
+      "lastUpdated": "2026-12-27T06:37:52.774Z",
+      "formats": {
+        "box": {},
+        "tennis": {
+          "batting": {
+            "runs": 54,
+            "innings": 7,
+            "average": 13.5,
+            "strikeRate": 83.08,
+            "highestScore": "29*",
+            "thirties": 0,
+            "fifties": 0,
+            "hundreds": 0,
+            "fours": 0,
+            "sixes": 4,
+            "notOuts": 3,
+            "matches": 10
+          },
+          "bowling": {
+            "wickets": 13,
+            "overs": 14.1,
+            "economy": 5.44,
+            "average": 5.92,
+            "bestBowling": "3/4",
+            "maidens": 0,
+            "runs": 77,
+            "dotBalls": 56,
+            "wides": 22,
+            "noBalls": 1,
+            "threeWickets": 1,
+            "fiveWickets": 0,
+            "matches": 10
+          },
+          "fielding": {
+            "catches": 4,
+            "stumpings": 0,
+            "runOuts": 0,
+            "caughtBehind": 0,
+            "matches": 10
           }
         }
       }
@@ -7583,7 +7829,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 7
       },
-      "lastUpdated": "2026-12-26T12:00:36.768Z",
+      "lastUpdated": "2026-12-27T06:37:52.802Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -7627,88 +7873,6 @@ const dashboardData = {
       }
     },
     {
-      "id": "53476447",
-      "name": "Vijay",
-      "batting": {
-        "runs": 12,
-        "innings": 5,
-        "average": 3,
-        "strikeRate": 50,
-        "highestScore": "7",
-        "thirties": 0,
-        "fifties": 0,
-        "hundreds": 0,
-        "fours": 0,
-        "sixes": 0,
-        "notOuts": 1,
-        "matches": 8
-      },
-      "bowling": {
-        "wickets": 11,
-        "overs": 11.1,
-        "economy": 5.55,
-        "average": 5.64,
-        "bestBowling": "3/4",
-        "maidens": 0,
-        "runs": 62,
-        "dotBalls": 45,
-        "wides": 20,
-        "noBalls": 1,
-        "threeWickets": 1,
-        "fiveWickets": 0,
-        "matches": 8
-      },
-      "fielding": {
-        "catches": 3,
-        "stumpings": 0,
-        "runOuts": 0,
-        "caughtBehind": 0,
-        "matches": 8
-      },
-      "lastUpdated": "2026-12-26T12:00:36.798Z",
-      "formats": {
-        "box": {},
-        "tennis": {
-          "batting": {
-            "runs": 12,
-            "innings": 5,
-            "average": 3,
-            "strikeRate": 50,
-            "highestScore": "7",
-            "thirties": 0,
-            "fifties": 0,
-            "hundreds": 0,
-            "fours": 0,
-            "sixes": 0,
-            "notOuts": 1,
-            "matches": 8
-          },
-          "bowling": {
-            "wickets": 11,
-            "overs": 11.1,
-            "economy": 5.55,
-            "average": 5.64,
-            "bestBowling": "3/4",
-            "maidens": 0,
-            "runs": 62,
-            "dotBalls": 45,
-            "wides": 20,
-            "noBalls": 1,
-            "threeWickets": 1,
-            "fiveWickets": 0,
-            "matches": 8
-          },
-          "fielding": {
-            "catches": 3,
-            "stumpings": 0,
-            "runOuts": 0,
-            "caughtBehind": 0,
-            "matches": 8
-          }
-        }
-      }
-    },
-    {
       "id": "49015980",
       "name": "Vijay TKM",
       "batting": {
@@ -7747,7 +7911,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 14
       },
-      "lastUpdated": "2026-12-26T12:00:37.197Z",
+      "lastUpdated": "2026-12-27T06:37:53.272Z",
       "formats": {
         "box": {
           "batting": {
@@ -7866,7 +8030,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 0
       },
-      "lastUpdated": "2026-12-26T12:00:36.802Z"
+      "lastUpdated": "2026-12-27T06:37:52.834Z"
     },
     {
       "id": "23651211",
@@ -7907,7 +8071,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 1
       },
-      "lastUpdated": "2026-12-26T12:00:36.872Z",
+      "lastUpdated": "2026-12-27T06:37:52.832Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -7954,18 +8118,18 @@ const dashboardData = {
       "id": "41474289",
       "name": "Vmr",
       "batting": {
-        "runs": 2823,
-        "innings": 208,
-        "average": 22.95,
-        "strikeRate": 144.7,
+        "runs": 2859,
+        "innings": 210,
+        "average": 22.87,
+        "strikeRate": 144.61,
         "highestScore": "72*",
         "thirties": 21,
         "fifties": 3,
         "hundreds": 0,
-        "fours": 183,
-        "sixes": 220,
+        "fours": 185,
+        "sixes": 223,
         "notOuts": 85,
-        "matches": 252
+        "matches": 254
       },
       "bowling": {
         "wickets": 148,
@@ -7980,16 +8144,16 @@ const dashboardData = {
         "noBalls": 41,
         "threeWickets": 11,
         "fiveWickets": 0,
-        "matches": 252
+        "matches": 254
       },
       "fielding": {
-        "catches": 47,
+        "catches": 50,
         "stumpings": 4,
         "runOuts": 15,
-        "caughtBehind": 6,
-        "matches": 252
+        "caughtBehind": 8,
+        "matches": 254
       },
-      "lastUpdated": "2026-12-26T12:00:36.938Z",
+      "lastUpdated": "2026-12-27T06:37:53.021Z",
       "formats": {
         "box": {
           "batting": {
@@ -8031,18 +8195,18 @@ const dashboardData = {
         },
         "tennis": {
           "batting": {
-            "runs": 657,
-            "innings": 43,
-            "average": 22.66,
-            "strikeRate": 148.98,
+            "runs": 693,
+            "innings": 45,
+            "average": 22.35,
+            "strikeRate": 148.39,
             "highestScore": "42",
             "thirties": 5,
             "fifties": 0,
             "hundreds": 0,
-            "fours": 59,
-            "sixes": 37,
+            "fours": 61,
+            "sixes": 40,
             "notOuts": 14,
-            "matches": 53
+            "matches": 55
           },
           "bowling": {
             "wickets": 18,
@@ -8057,14 +8221,14 @@ const dashboardData = {
             "noBalls": 8,
             "threeWickets": 3,
             "fiveWickets": 0,
-            "matches": 53
+            "matches": 55
           },
           "fielding": {
-            "catches": 17,
+            "catches": 20,
             "stumpings": 4,
             "runOuts": 4,
-            "caughtBehind": 5,
-            "matches": 53
+            "caughtBehind": 7,
+            "matches": 55
           }
         }
       }
@@ -8108,7 +8272,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 20
       },
-      "lastUpdated": "2026-12-26T12:00:36.859Z",
+      "lastUpdated": "2026-12-27T06:37:52.888Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -8190,7 +8354,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 8
       },
-      "lastUpdated": "2026-12-26T12:00:37.203Z",
+      "lastUpdated": "2026-12-27T06:37:53.321Z",
       "formats": {
         "box": {},
         "tennis": {
@@ -8272,7 +8436,7 @@ const dashboardData = {
         "caughtBehind": 0,
         "matches": 52
       },
-      "lastUpdated": "2026-12-26T12:00:37.237Z",
+      "lastUpdated": "2026-12-27T06:37:53.342Z",
       "formats": {
         "box": {
           "batting": {
@@ -8330,8 +8494,8 @@ const dashboardData = {
         "41473990",
         "44877085",
         "7371073",
-        "3224827",
         "30000671",
+        "3224827",
         "52912684",
         "52078574",
         "43668809",
@@ -8355,13 +8519,13 @@ const dashboardData = {
         "13277087",
         "53368586",
         "49792951",
-        "55161960",
-        "51564179",
-        "37775058",
         "52858716",
+        "51564179",
+        "55161960",
+        "37775058",
         "3224789",
-        "50519480",
         "52294685",
+        "50519480",
         "50749899",
         "3227167",
         "48320216",
@@ -8425,8 +8589,8 @@ const dashboardData = {
         "52078574",
         "42504857",
         "3227167",
-        "41473993",
         "38457602",
+        "41473993",
         "48320216",
         "53368586",
         "51564179",
@@ -8439,9 +8603,9 @@ const dashboardData = {
         "49015980",
         "41832657",
         "50749899",
+        "52858716",
         "3224806",
         "53476447",
-        "52858716",
         "44877094",
         "51293275",
         "41474287",
@@ -8601,8 +8765,8 @@ const dashboardData = {
         "48320216",
         "38457602",
         "50749899",
-        "3224846",
-        "52858716"
+        "52858716",
+        "3224846"
       ]
     },
     "box": {
@@ -8662,20 +8826,20 @@ const dashboardData = {
         "43183920",
         "43668809",
         "41832657",
-        "49792919",
         "49015980",
         "42047823",
+        "49792919",
         "32928266",
         "3224839",
         "43862252",
         "38457602",
+        "52858716",
         "3224789",
         "53368586",
         "3224846",
         "44877094",
-        "52858716",
-        "43184469",
         "52078574",
+        "43184469",
         "41833160",
         "41474287",
         "3224203",
@@ -8696,15 +8860,15 @@ const dashboardData = {
         "30000671",
         "41473990",
         "41473991",
-        "41474287",
         "52078574",
+        "41474287",
         "3224827",
         "41474289",
         "49792919",
         "42047823",
         "43668809",
-        "43183920",
         "52858716",
+        "43183920",
         "41832657",
         "44877094",
         "43184469",
@@ -8745,8 +8909,8 @@ const dashboardData = {
         "3224839",
         "43183920",
         "41832657",
-        "41474287",
         "44877094",
+        "41474287",
         "42047823",
         "52858716",
         "38457602",
